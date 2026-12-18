@@ -3,25 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F3E6EE">
-<title>شمّاعة الخلاف المشروخة</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧣</text></svg>">
+<meta name="theme-color" content="#FBF6F7">
+<title>حِرز · تدريب الشاطبية</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌷</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F3E6EE; --card:#FFF7FA; --ink:#1F2440; --muted:#6B6684; --line:#E2CBD8;
-  --rose:#C4506D; --rose-soft:#F5D9E3; --mint:#4F8A64; --mint-soft:#DCEFE3;
-  --lav:#5B5F86; --lav-soft:#E6E3F1; --ramz:#A63A58; --wrong:#B8323A; --glow:rgba(224,112,138,.22); --stripe:rgba(74,77,106,.06);
+  --paper:#FBF6F7; --card:#FFFFFF; --ink:#3A2C3B; --muted:#857584; --line:#EADCE1;
+  --rose:#C25B6B; --rose-soft:#F6E3E7; --mint:#4E9A8C; --mint-soft:#E1F1EC;
+  --lav:#7F74B3; --lav-soft:#ECE9F6; --ramz:#C0392B; --wrong:#B23A50;
   --verse:'Amiri','Noto Naskh Arabic','Traditional Arabic',serif;
   --ui:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;
-  --hand:'Readex Pro','IBM Plex Sans Arabic',sans-serif;
+  --hand:'Aref Ruqaa','Amiri',serif;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#1C2036; --card:#2A2E4A; --ink:#F3E6EE; --muted:#B9B2CC; --line:#43476A; --rose:#E0708A; --rose-soft:#3A2F4A; --mint:#7FC4A0; --mint-soft:#24382F; --lav:#C9A6D8; --lav-soft:#34304F; --ramz:#F0A0B4; --wrong:#EF6B6B; --glow:rgba(224,112,138,.38); --stripe:rgba(243,230,238,.045);}}
+  --paper:#1F1820; --card:#2A2129; --ink:#F2E8EE; --muted:#B5A3B1; --line:#3E323D;
+  --rose:#E08797; --rose-soft:#3A2630; --mint:#7CC4B5; --mint-soft:#203A35;
+  --lav:#ABA2DA; --lav-soft:#2C2840; --ramz:#F07A6B; --wrong:#F08A9C;}}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--ui);font-size:17px;line-height:1.7;-webkit-tap-highlight-color:transparent}
@@ -185,7 +187,7 @@ td.s{font-family:var(--verse);font-size:21px;color:var(--ramz);width:56px;text-a
 .mine{background:var(--lav-soft);border-radius:14px;padding:10px 14px;margin:10px 0;font-size:15px}
 .lnk{background:none;border:0;color:var(--lav);text-decoration:underline;cursor:pointer;font-size:14px;padding:4px 0}
 
-:root[data-theme="dark"]{--paper:#1C2036; --card:#2A2E4A; --ink:#F3E6EE; --muted:#B9B2CC; --line:#43476A; --rose:#E0708A; --rose-soft:#3A2F4A; --mint:#7FC4A0; --mint-soft:#24382F; --lav:#C9A6D8; --lav-soft:#34304F; --ramz:#F0A0B4; --wrong:#EF6B6B; --glow:rgba(224,112,138,.38); --stripe:rgba(243,230,238,.045);}
+:root[data-theme="dark"]{--paper:#1F1820;--card:#2A2129;--ink:#F2E8EE;--muted:#B5A3B1;--line:#3E323D;--rose:#E08797;--rose-soft:#3A2630;--mint:#7CC4B5;--mint-soft:#203A35;--lav:#ABA2DA;--lav-soft:#2C2840;--ramz:#F07A6B;--wrong:#F08A9C}
 .theme{background:none;border:1px solid var(--line);border-radius:999px;width:40px;height:40px;cursor:pointer;font-size:18px;line-height:1;padding:0}
 .homebar{display:flex;justify-content:flex-end;margin-bottom:-6px}
 .hbtns{display:flex;gap:8px;align-items:center}
@@ -459,136 +461,669 @@ td.s{font-family:var(--verse);font-size:21px;color:var(--ramz);width:56px;text-a
 
 .half.off{opacity:.34;filter:grayscale(.7);pointer-events:none;user-select:none}
 .ask-note{display:inline-block;font-family:var(--disp);font-size:13.5px;font-weight:600;color:var(--ua,var(--rose));background:color-mix(in srgb,var(--ua,var(--rose)) 14%,transparent);padding:6px 14px;border-radius:999px;margin:0 0 12px}
-
-/* ===== غرفة الشماعة ===== */
-body{background-color:var(--paper);background-image:radial-gradient(120% 55% at 18% 8%,var(--glow),transparent 62%),repeating-linear-gradient(90deg,var(--stripe) 0 2px,transparent 2px 38px),radial-gradient(circle at 19px 19px,var(--stripe) 2px,transparent 3px);background-size:auto,auto,38px 56px;background-attachment:fixed;min-height:100vh}
-.brand{font-family:var(--disp);font-weight:700;font-size:19px;color:var(--rose)}
-.hero{position:relative;padding:14px 4px 0;min-height:300px}
-.hero h1{font-family:var(--disp);font-weight:700;font-size:50px;line-height:1.1;width:62%;position:relative;z-index:2}
-.hero h1 span{color:var(--rose);display:inline-block}
-.hero h1 em{font-style:normal;font-size:40px;color:var(--ramz)}
-.rack{position:absolute;left:-4px;top:6px;width:150px;height:315px;z-index:1;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25))}
-.pill,.count{display:inline-block;padding:5px 14px;border-radius:999px;border:1.5px solid var(--lav);color:var(--lav);background:color-mix(in srgb,var(--lav) 12%,transparent);font-size:14px;font-weight:600;margin-top:10px}
-.hero p{position:relative;z-index:2}
-.rail{height:12px;border-radius:6px;margin-top:22px;background:linear-gradient(180deg,#d9a1b4,#7a5470);box-shadow:0 8px 14px -6px rgba(0,0,0,.55)}
-.tiles{margin:12px 0 0;padding:0 6px;gap:14px}
-.tile{aspect-ratio:auto;min-height:150px;border-radius:6px 6px 34px 34px/6px 6px 16px 16px;padding:28px 14px 16px;box-shadow:0 18px 26px -14px rgba(0,0,0,.55)}
-.tile::before{content:'';position:absolute;top:-6px;right:50%;margin-right:-7px;width:14px;height:14px;border-radius:50%;border:3px solid #e8b7c8;background:var(--paper);z-index:2}
-.t-main{background:linear-gradient(160deg,#e0708a,#a8456a);color:#fff4f8}
-.t-exam{background:linear-gradient(160deg,#fdf1f6,#ecd3e0);color:#1f2440;border-color:transparent;--accent:#7a5a78}
-.t-mist{background:color-mix(in srgb,var(--card) 70%,transparent);border:1.5px solid color-mix(in srgb,var(--lav) 60%,transparent);color:var(--ink);--accent:var(--rose)}
-.tile.wide{min-height:84px;padding:14px 16px;border-radius:22px;margin-top:2px}
-.tile.wide::before{display:none}
-.lbcard{border:1.5px solid var(--lav);background:color-mix(in srgb,var(--card) 82%,transparent);border-radius:22px;margin-top:22px}
-.lbcard b{font-family:var(--disp)}
-/* السؤال: إطار ذهبي مقوّس */
-.sx .prompt{position:relative;text-align:center;color:#1f2440;font-size:22px;line-height:1.65;padding:44px 24px 26px;margin:0 0 22px;border:7px solid transparent;border-radius:150px 150px 28px 28px/120px 120px 28px 28px;background:linear-gradient(180deg,#fdf1f6,#ecd3e0) padding-box,linear-gradient(160deg,#f4cfdc,#c98aa0 55%,#7a5470) border-box;box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
-.sx .prompt.long{font-size:19px;padding-top:46px}
-.sx .opts{position:relative;padding-top:16px;background:linear-gradient(180deg,#d9a1b4,#7a5470) top/100% 10px no-repeat;border-radius:5px}
-.sx .opt{border-radius:8px 8px 22px 22px/8px 8px 12px 12px;border-color:color-mix(in srgb,var(--lav) 35%,var(--line));background:color-mix(in srgb,var(--card) 88%,transparent)}
-.sx .opt::before{border-radius:50%}
-.sx-kick b{font-family:var(--disp)}
-.dock{background:linear-gradient(180deg,#fdf1f6,#ecd3e0);color:#1f2440}
-.dock.ok,.dock.no{background:linear-gradient(180deg,#fdf1f6,#ecd3e0)}
-.dock .dk-ex,.dock .dk-ans{color:#1f2440}
-.dock.ok .dk-head b{color:#3d6a2a}.dock.no .dk-head b{color:#a8323f}
-.dk-ref{background:rgba(31,36,64,.1);color:#4a4d6a}
-/* النتيجة: مرآة */
-.ring.xl{width:190px;height:236px;margin:6px auto 18px;border-radius:50%;border:9px solid transparent;background:radial-gradient(100% 80% at 35% 25%,#fff5f9,#ecd3e0) padding-box,linear-gradient(160deg,#f4cfdc,#c98aa0 55%,#7a5470) border-box;box-shadow:0 24px 40px -14px rgba(0,0,0,.6)}
-.ring.xl .tr{stroke:rgba(168,69,106,.2)}
-.ring.xl .pg{stroke:#e0708a}
-.ring.xl b{color:#1f2440}
-.rs-stats div{border-radius:8px 8px 22px 22px/8px 8px 12px 12px;background:linear-gradient(160deg,#fdf1f6,#ecd3e0);border:0;color:#1f2440}
-.rs-stats small{color:#4a4d6a}
-.rs-dots i.ok{background:var(--mint)}
-
-/* ===== حركة الانتقال بين الصفحات ===== */
-::view-transition-group(root){animation-duration:.55s}
-::view-transition-old(root){animation:vtOutF .34s cubic-bezier(.4,0,1,1) both}
-::view-transition-new(root){animation:vtInF .6s cubic-bezier(.22,1,.36,1) both}
-html[data-dir="back"]::view-transition-old(root){animation-name:vtOutB}
-html[data-dir="back"]::view-transition-new(root){animation-name:vtInB}
-@keyframes vtInF{from{opacity:0;transform:translateX(-56px) scale(.95);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
-@keyframes vtOutF{to{opacity:0;transform:translateX(44px) scale(.97);filter:blur(5px)}}
-@keyframes vtInB{from{opacity:0;transform:translateX(56px) scale(.95);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
-@keyframes vtOutB{to{opacity:0;transform:translateX(-44px) scale(.97);filter:blur(5px)}}
-.tile,.sx .opt,.go,.ghost{will-change:transform}
-.tile:nth-child(1){animation:tileDrop .7s cubic-bezier(.34,1.4,.64,1) .08s both}
-.tile:nth-child(2){animation:tileDrop .7s cubic-bezier(.34,1.4,.64,1) .18s both}
-.tile:nth-child(3){animation:tileDrop .7s cubic-bezier(.34,1.4,.64,1) .28s both}
-@keyframes tileDrop{from{opacity:0;transform:translateY(-26px) rotate(-2deg);transform-origin:50% 0}60%{transform:translateY(5px) rotate(.8deg)}to{opacity:1;transform:none}}
-.sx .prompt{animation:archIn .7s cubic-bezier(.22,1,.36,1) both}
-.sx .opts .opt{animation:clothIn .55s cubic-bezier(.22,1,.36,1) both;transform-origin:50% 0}
-.sx .opts .opt:nth-child(1){animation-delay:.12s}.sx .opts .opt:nth-child(2){animation-delay:.2s}.sx .opts .opt:nth-child(3){animation-delay:.28s}.sx .opts .opt:nth-child(4){animation-delay:.36s}
-@keyframes archIn{from{opacity:0;transform:translateY(-18px) scale(.94)}to{opacity:1;transform:none}}
-@keyframes clothIn{from{opacity:0;transform:translateY(-12px) scaleY(.88)}to{opacity:1;transform:none}}
-.ring.xl{animation:mirrorIn .9s cubic-bezier(.34,1.3,.64,1) both}
-@keyframes mirrorIn{from{opacity:0;transform:scale(.7) rotate(-6deg)}to{opacity:1;transform:none}}
-
-/* ===== مواصفات الحركة (دفع صفحة بعمق) ===== */
-::view-transition-group(root){animation-duration:.45s;animation-timing-function:cubic-bezier(.32,.72,0,1)}
-::view-transition-old(root),::view-transition-new(root){mix-blend-mode:normal;animation-duration:.45s;animation-timing-function:cubic-bezier(.32,.72,0,1)}
-::view-transition-new(root){z-index:2;animation-name:pushIn;box-shadow:0 0 60px rgba(0,0,0,.35)}
-::view-transition-old(root){z-index:1;animation-name:pushOut}
-html[data-dir="back"]::view-transition-new(root){z-index:1;animation-name:popIn2;box-shadow:none}
-html[data-dir="back"]::view-transition-old(root){z-index:2;animation-name:popOut2;box-shadow:0 0 60px rgba(0,0,0,.35)}
-@keyframes pushIn{from{transform:translateX(-100%)}to{transform:none}}
-@keyframes pushOut{from{transform:none;filter:none}to{transform:translateX(28%);filter:brightness(.65)}}
-@keyframes popIn2{from{transform:translateX(28%);filter:brightness(.65)}to{transform:none;filter:none}}
-@keyframes popOut2{from{transform:none}to{transform:translateX(-100%)}}
-.tile{transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease}
-.tile:active{transform:scale(.96);transition-duration:.12s}
-.sx .opt:not([disabled]):active{transform:scale(.97);transition-duration:.12s}
-.hero::before{content:'';position:absolute;left:0;top:14px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(255,240,246,.6),rgba(255,240,246,0) 68%);z-index:0}
-html,body{overflow-x:hidden}
-.hero{overflow:visible}
+.parts .ct b{font-size:18px;line-height:1.4}
+.uchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.uc{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 15px;min-height:42px;font-family:inherit;font-size:14.5px;line-height:1.4;cursor:pointer;touch-action:manipulation;transition:transform .22s cubic-bezier(.34,1.56,.64,1),background .2s,border-color .2s}
+.uc.on{background:var(--ua);border-color:var(--ua);color:var(--card);font-weight:600}
+.uc:active{transform:scale(.95)}
 </style>
 </head>
 <body>
 <div class="wrap" id="app"></div>
 <script>
 /* ===== حرز — البيانات وبنك الأسئلة ===== */
-/* شمّاعة الخلاف المشروخة — بنك الأسئلة (كله اختيار من متعدد) */
-const READERS=[],RAWIS=[],GROUPS=[],SHAHID=[],ALL={};
-const UNITS=[{id:'u1',title:'شمّاعة الخلاف المشروخة',pages:'ص ١–٧'}];
+const READERS = [
+  {id:'nafi',name:'نافع',sym:'أ',word:'أبج',nisba:'المدني',full:'نافع بن عبدالرحمن الليثي',death:167,via:'بلا واسطة',rawis:['qalun','warsh']},
+  {id:'ibnkathir',name:'ابن كثير',sym:'د',word:'دهز',nisba:'المكي',full:'عبدالله بن كثير الداري',death:120,via:'بواسطة',rawis:['bazzi','qunbul']},
+  {id:'abuamr',name:'أبو عمرو',sym:'ح',word:'حطي',nisba:'البصري',full:'زبان بن العلاء بن عمار المازني',death:155,via:'بواسطة يحيى اليزيدي',rawis:['duri_a','susi']},
+  {id:'ibnamir',name:'ابن عامر',sym:'ك',word:'كلم',nisba:'الشامي',full:'عبدالله بن عامر بن يزيد اليحصبي',death:118,via:'بواسطة',rawis:['hisham','ibndhakwan']},
+  {id:'asim',name:'عاصم',sym:'ن',word:'نصع',nisba:'الكوفي',full:'أبو بكر عاصم بن أبي النجود الأسدي',death:128,via:'بلا واسطة',rawis:['shuba','hafs']},
+  {id:'hamza',name:'حمزة',sym:'ف',word:'فضق',nisba:'الكوفي',full:'أبو عمارة حمزة بن حبيب الزيات',death:156,via:'بواسطة سليم',rawis:['khalaf','khallad']},
+  {id:'kisai',name:'الكسائي',sym:'ر',word:'رست',nisba:'الكوفي',full:'أبو الحسن علي بن حمزة النحوي',death:189,via:'بلا واسطة',rawis:['abulharith','duri_k']},
+];
+const RAWIS = [
+  {id:'qalun',name:'قالون',sym:'ب',of:'nafi',full:'أبو موسى عيسى بن مينا',death:205},
+  {id:'warsh',name:'ورش',sym:'ج',of:'nafi',full:'أبو سعيد عثمان بن سعيد المصري',death:197},
+  {id:'bazzi',name:'البزي',sym:'ه',of:'ibnkathir',full:'أبو الحسن أحمد بن محمد البزي',death:255},
+  {id:'qunbul',name:'قنبل',sym:'ز',of:'ibnkathir',full:'أبو عمرو محمد بن عبدالرحمن المخزومي',death:291},
+  {id:'duri_a',name:'الدوري',label:'دوري أبي عمرو',sym:'ط',of:'abuamr',full:'أبو عمر حفص بن عمر الدوري البغدادي',death:246},
+  {id:'susi',name:'السوسي',sym:'ي',of:'abuamr',full:'أبو شعيب صالح بن زياد السوسي الأهوازي',death:261},
+  {id:'hisham',name:'هشام',sym:'ل',of:'ibnamir',full:'أبو الوليد هشام بن عمار بن نصير',death:246},
+  {id:'ibndhakwan',name:'ابن ذكوان',sym:'م',of:'ibnamir',full:'عبدالله بن أحمد بن بشير بن ذكوان',death:242},
+  {id:'shuba',name:'شعبة',sym:'ص',of:'asim',full:'أبو بكر شعبة المشهور بابن عياش',death:193},
+  {id:'hafs',name:'حفص',sym:'ع',of:'asim',full:'أبو عمر حفص بن سليمان الكوفي',death:180},
+  {id:'khalaf',name:'خلف',sym:'ض',of:'hamza',full:'أبو محمد خلف بن هشام البزار',death:229},
+  {id:'khallad',name:'خلاد',sym:'ق',of:'hamza',full:'أبو عيسى خلاد بن خالد الصيرفي',death:220},
+  {id:'abulharith',name:'أبو الحارث',sym:'س',of:'kisai',full:'أبو الحارث الليث بن خالد البغدادي',death:240},
+  {id:'duri_k',name:'الدوري',label:'دوري الكسائي',sym:'ت',of:'kisai',full:'أبو عمر حفص الدوري',death:246},
+];
+const ALL = {}; READERS.forEach(r=>ALL[r.id]=r); RAWIS.forEach(r=>ALL[r.id]=r);
+const label = id => ALL[id].label || ALL[id].name;
+const KUFI = ['asim','hamza','kisai'];
+const GROUPS = [
+  {sym:'ث',kind:'حرفي',m:KUFI,desc:'الكوفيون: عاصم وحمزة والكسائي'},
+  {sym:'خ',kind:'حرفي',m:['ibnkathir','abuamr','ibnamir',...KUFI],desc:'القراء السبعة ما عدا نافعاً'},
+  {sym:'ذ',kind:'حرفي',m:[...KUFI,'ibnamir'],desc:'الكوفيون وابن عامر'},
+  {sym:'ظ',kind:'حرفي',m:[...KUFI,'ibnkathir'],desc:'الكوفيون وابن كثير'},
+  {sym:'غ',kind:'حرفي',m:[...KUFI,'abuamr'],desc:'الكوفيون وأبو عمرو'},
+  {sym:'ش',kind:'حرفي',m:['hamza','kisai'],desc:'حمزة والكسائي'},
+  {sym:'صحبة',kind:'كلمي',m:['hamza','kisai','shuba'],desc:'حمزة والكسائي وشعبة'},
+  {sym:'صحاب',kind:'كلمي',m:['hamza','kisai','hafs'],desc:'حمزة والكسائي وحفص'},
+  {sym:'عمّ',kind:'كلمي',m:['nafi','ibnamir'],desc:'نافع وابن عامر'},
+  {sym:'سما',kind:'كلمي',m:['nafi','ibnkathir','abuamr'],desc:'نافع وابن كثير وأبو عمرو'},
+  {sym:'حقّ',kind:'كلمي',m:['ibnkathir','abuamr'],desc:'ابن كثير وأبو عمرو'},
+  {sym:'نفر',kind:'كلمي',m:['ibnkathir','abuamr','ibnamir'],desc:'ابن كثير وأبو عمرو وابن عامر'},
+  {sym:'حرميّ',kind:'كلمي',m:['nafi','ibnkathir'],desc:'نافع وابن كثير'},
+  {sym:'حصن',kind:'كلمي',m:[...KUFI,'nafi'],desc:'الكوفيون ونافع'},
+];
+
+/* الأقسام: p1 = ملخص الفتري، p2 = ما بعد الفتري. (محذوف بطلب: الاستعاذة، الأربع الزهر، الأضداد) */
+const PARTS=[{id:'p1',title:'قبل الفتري'},{id:'p2',title:'بعد الفتري'}];
+const UNITS = [
+  {id:'u1',part:'p1',title:'التمهيد والقراء والرواة',pages:'ص ١–٢'},
+  {id:'u2',part:'p1',title:'الرموز الفردية',pages:'ص ٢'},
+  {id:'u3',part:'p1',title:'الرموز الجماعية ومنهج الناظم',pages:'ص ٢–٤'},
+  {id:'u4',part:'p1',title:'البسملة',pages:'ص ٥–٦'},
+  {id:'u5',part:'p1',title:'سورة أم القرآن',pages:'ص ٦–٧'},
+  {id:'u6',part:'p1',title:'الإدغام الكبير',pages:'ص ٧–١٠'},
+  {id:'u7',part:'p1',title:'هاء الكناية',pages:'ص ١٠'},
+  {id:'u8',part:'p1',title:'المد والقصر',pages:'ص ١٠–١٢'},
+  {id:'u9',part:'p1',title:'فرش البقرة (الجزء الأول)',pages:'ص ١٣'},
+  {id:'u10',part:'p2',title:'الهمزتان من كلمة',pages:'ص ١–٣'},
+  {id:'u11',part:'p2',title:'الهمزتان من كلمتين',pages:'ص ٣–٥'},
+  {id:'u12',part:'p2',title:'الهمز المفرد',pages:'ص ٥–٦'},
+  {id:'u13',part:'p2',title:'النقل والسكت',pages:'ص ٦–٧'},
+  {id:'u14',part:'p2',title:'تكملة فرش البقرة',pages:'ص ٨–١٠'},
+];
+/* أبيات الواجهة: الشطران، والرموز بين { } */
+const HERO=[
+  ['وَمَالِكِ يَوْمِ الدِّينِ {رَاوِيهِ} {نَاصِرٌ}','وَعِنْدَ سِرَاطٍ وَالسِّرَاطَ {لِقُنْبُلَا}'],
+  ['وَبَسْمَلَ بَيْنَ السُّورَتَيْنِ {بِسُنَّةٍ}','{رِجَالٌ} {نَمَوْهَا} {دِرْيَةً} وَتَحَمُّلَا'],
+  ['وَتَسْهِيلُ أُخْرَى هَمْزَتَيْنِ بِكِلْمَةٍ','{سَمَا} وَبِذَاتِ الْفَتْحِ خُلْفٌ {لِتَجْمُلَا}'],
+  ['وَقَالُونُ وَالْبَزِّيُّ فِي الْفَتْحِ وَافَقَا','وَفِي غَيْرِهِ كَالْيَا وَكَالْوَاوِ سَهَّلَا'],
+  ['وَحَرِّكْ {لِوَرْشٍ} كُلَّ سَاكِنِ آخِرٍ','صَحِيحٍ بِشَكْلِ الْهَمْزِ وَاحْذِفْهُ مُسْهِلَا'],
+  ['وَقُلْ حَسَنًا {شُكْرًا} وَحُسْنًا بِضَمِّهِ','وَسَاكِنِهِ الْبَاقُونَ وَاحْسِنْ مُقَوِّلَا'],
+];
+
+/* ===== أدوات ===== */
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function norm(s){return (s||'').replace(/[ً-ٰٟـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/\s+/g,' ').trim()}
-function parseNames(){return new Set()}
-function setMatches(){return false}
+function pick(a,n,excl=[]){return shuffle(a.filter(x=>!excl.includes(x))).slice(0,n)}
+function names(ids){const n=ids.map(label);return n.length<2?n[0]:n.slice(0,-1).join('، ')+' و'+n[n.length-1]}
+function norm(s){return (s||'').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ء/g,'').replace(/[^\u0621-\u064Aa-zA-Z0-9\s]/g,' ').replace(/\s+/g,' ').trim()}
+
+/* تحويل نص أسماء إلى مجموعة معرفات */
+const ALIASES = [
+  ['الكوفيون',KUFI],['الكوفيين',KUFI],['الكوفي',KUFI],
+  ['دوري ابي عمرو',['duri_a']],['دوري الكسايي',['duri_k']],
+  ['اهل سما',['nafi','ibnkathir','abuamr']],['سما',['nafi','ibnkathir','abuamr']],['الكوفيون الثلاثه',KUFI],['ابي عمرو',['abuamr']],['البزى',['bazzi']],
+  ['ابن كثير',['ibnkathir']],['المكي',['ibnkathir']],['ابو عمرو',['abuamr']],['ابوعمرو',['abuamr']],['البصري',['abuamr']],
+  ['ابن عامر',['ibnamir']],['الشامي',['ibnamir']],['اليحصبي',['ibnamir']],['ابن ذكوان',['ibndhakwan']],['ابو الحارث',['abulharith']],
+  ['نافع',['nafi']],['المدني',['nafi']],['عاصم',['asim']],['حمزه',['hamza']],['الكسايي',['kisai']],['كسايي',['kisai']],
+  ['قالون',['qalun']],['ورش',['warsh']],['البزي',['bazzi']],['قنبل',['qunbul']],['الدوري',['duri']],['السوسي',['susi']],
+  ['هشام',['hisham']],['شعبه',['shuba']],['حفص',['hafs']],['خلف',['khalaf']],['خلاد',['khallad']],
+].map(([a,ids])=>[norm(a).split(' '),ids]).sort((x,y)=>y[0].length-x[0].length);
+function parseNames(text){
+  const t=norm(text).split(' ').filter(Boolean);const out=new Set();let i=0;
+  while(i<t.length){let hit=false;
+    for(const [al,ids] of ALIASES){
+      for(const strip of [false,true]){
+        const first=strip?(t[i].startsWith('و')?t[i].slice(1):null):t[i];
+        if(first===null)continue;
+        const seg=[first,...t.slice(i+1,i+al.length)];
+        if(seg.length===al.length&&seg.every((w,k)=>w===al[k])){ids.forEach(x=>out.add(x));i+=al.length;hit=true;break}
+      }
+      if(hit)break;
+    }
+    if(!hit)i++;
+  }
+  return out;
+}
+function sameSet(a,b){a=[...a];b=[...b];return a.length===b.length&&a.every(x=>b.includes(x))}
+function setMatches(text,ids){
+  const got=parseNames(text);
+  const want=new Set(ids.map(x=>x.startsWith('duri')?x:x));
+  // الدوري العامة تقبل عن أي دوري
+  if(got.has('duri')){got.delete('duri');for(const d of ['duri_a','duri_k'])if(want.has(d)&&!got.has(d)){got.add(d);break}}
+  return sameSet(got,want);
+}
+
+
+/* ===== بنك الأسئلة ===== */
 function buildBank(){
-  const B=[];
-  const Q=(n,prompt,correct,wrongs,explain,ref)=>B.push({id:'u1-'+n,unit:'u1',type:'mcq',prompt,options:[correct,...wrongs],correct,explain,ref});
-  Q(2,'على ماذا اتفق جمهور العلماء من جميع المذاهب؟','وجوب تغطية المرأة المسلمة وجهها وكفيها عن الرجال الأجانب',['جواز كشف المرأة المسلمة وجهها وكفيها أمام الأجانب مطلقاً','استحباب تغطية المرأة المسلمة وجهها وكفيها دون وجوبها','وجوب تغطية المرأة المسلمة وجهها وكفيها أمام محارمها'],'اتفق الجمهور على وجوب التغطية عن الرجال الأجانب في أحوال معينة.','ص٢');
-  Q(5,'في أي شيء اختلف الجمهور بعد اتفاقهم على وجوب التغطية؟','العلة (السبب) الموجبة للتغطية',['أصل الحكم بين الوجوب والاستحباب','مقدار الستر المطلوب في الصلاة','من يجب الستر عنه من الرجال'],'اتفقوا على وجوب التغطية لكنهم اختلفوا في العلة.','ص٣');
-  Q(6,'إلى كم فريق انقسم العلماء في علة التغطية؟','فريقين',['ثلاثة فرق','أربعة فرق','خمسة فرق'],'الفريق الأول: «لأنها عورة». الفريق الثاني: «خشية الفتنة».','ص٣');
-  Q(7,'ما علة التغطية عند الفريق الأول؟','لأنها عورة',['خشية الفتنة','فساد الزمان','النظر بشهوة'],'يرى الفريق الأول أن المرأة عورة فتستر وجهها وكفيها.','ص٣');
-  Q(8,'ما علة التغطية عند الفريق الثاني؟','خشية الفتنة',['لأنها عورة','فساد الزمان','النظر بشهوة'],'علة الفريق الثاني هي «خشية الفتنة».','ص٣');
-  Q(9,'ما الذي يترتب على القول بأن المرأة «عورة» في الفريق الأول؟','تُستر وتُحجب مطلقاً',['تُستر عند خشية الفتنة فقط','تُستر عند النظر بشهوة فقط','تُستر في الأماكن العامة فقط'],'قال الفريق الأول: «فتُستر وتُحجب مطلقاً».','ص٣');
-  Q(10,'أي القائلين التاليين يرى أن علة التغطية «أنها عورة»؟','متأخرو الحنفية',['متقدمو الحنفية','متقدمو الشافعية','ابن بطال من المالكية'],'قال بها متأخرو الحنفية ومتأخرو المالكية على المشهور، وهي الراجح المعتمد عند الشافعية، ومذهب الحنابلة.','ص٣');
-  Q(11,'أي القائلين التاليين يرى أن علة التغطية «خشية الفتنة»؟','متقدمو الحنفية',['متأخرو الحنفية','متأخرو المالكية','مذهب الحنابلة'],'قال بها متقدمو الحنفية ومتقدمو الشافعية (مقابل الصحيح المعتمد) وابن بطال من المالكية.','ص٣');
-  Q(13,'من القائل من المالكية بعلة «خشية الفتنة»؟','ابن بطال',['متأخرو المالكية','مشهور مذهب المالكية','جمهور علماء المالكية'],'متأخرو المالكية على المشهور عندهم من الفريق الأول، وابن بطال من الفريق الثاني.','ص٣');
-  Q(18,'أي مما يلي من الحالات التي لا تخرج عنها أدلتهم؟','أن تكون في حق القواعد من النساء',['أن تكون في حق الشابات المتزوجات','أن تكون بعد نزول فرض الحجاب','أن تكون في الأحاديث المتفق عليها'],'الحالة الثانية: في حق القواعد من النساء.','ص٤');
-  Q(19,'أي هذه ليست من الحالات الأربع لأدلتهم؟','أن تكون في حق المحارم',['أن تكون ضعيفة','أن تكون قبل نزول فرض الحجاب','أن تكون لحالة مخصوصة'],'الحالات: ضعيفة، القواعد، قبل فرض الحجاب، حالة مخصوصة.','ص٤');
-  Q(20,'ما أمثلة «الحالة المخصوصة» التي ذكرها الملف؟','الخطبة والعلاج والشهادة',['الدراسة والعمل والتسوق','السفر والزيارة والضيافة','الصلاة والصيام والاعتكاف'],'مثل: الخطبة والعلاج والشهادة.','ص٤');
-  Q(22,'ما المقصود بمخالفة الجِبِلّة في الرد؟','أن الله جبل الرجال والنساء على الميل لبعضهم فلا تؤمن الفتنة',['أن الله جبل النساء على الحياء فتؤمن الفتنة بهن دائماً','أن الله جبل الرجال على النفرة من النساء وعدم الميل إليهن','أن الله جبل الرجال على غض البصر فتؤمن الفتنة عندهم'],'«إن الله جبل الرجال والنساء على الميل لبعضهم».','ص٤');
-  Q(24,'بحسب الحديث الذي أورده الملف، في ماذا كانت أول فتنة بني إسرائيل؟','في النساء',['في المال','في الملك','في الحكم'],'«فإن أول فتنة بني إسرائيل كانت في النساء».','ص٤');
-  Q(25,'ما حاصل الوجه الثالث «فرض الحجاب في خير زمان»؟','أنهن أُمرن بالحجاب في خير القرون فمن بعدهم أولى',['أن الصحابيات كنّ يكشفن وجوههن لأن الفتنة مأمونة','أن الحجاب فُرض لفساد الزمان في عهد النبوة فقط','أن زماننا أصلح من خير القرون فتؤمن فيه الفتنة'],'الأمر بالحجاب نزل في خير القرون فكيف يؤمن الفتنة زمان بعدهم؟','ص٤');
-  Q(26,'ما المقصود باشتراط «الأمن من الفتنة» و«النظر بغير شهوة» في كلام الفقهاء؟','أنه في حق ناظر مخصوص يباح له النظر للحاجة والضرورة',['أنه في حق كل رجل في الأسواق والأماكن العامة','أنه في حق الرجال الصالحين دون غيرهم من الناس','أنه في حق النساء الكبيرات دون الشابات منهن'],'مرادهم ناظر مخصوص ممن يباح له النظر للحاجة والضرورة.','ص٥');
-  Q(27,'من أمثلة الناظر المخصوص الذي يباح له النظر للحاجة والضرورة:','الطبيب والقاضي',['الجار والصديق','البائع والمشتري','المعلم والزميل'],'مثّل الملف بالطبيب والقاضي وغيرهما.','ص٥');
-  Q(28,'لماذا لا تتحقق شروط الأمن من الفتنة إذا أسفرت المرأة أمام الجماهير؟','لأن بين الناس الكافر والفاسق وغيرهما',['لأن عدد الرجال الأجانب بين الناس قليل','لأن الأصل في الجماهير الاستقامة والصلاح','لأن الفقهاء لم يشترطوا ذلك أصلاً'],'لعدم إمكان تحقق الشروط، وفي الناس الكافر والفاسق وغيرهما.','ص٥');
-  Q(34,'ما حكم النظر الزائد من الخاطب إذا اكتفى بالنظر إليها مرة عند الحنفية؟','يحرم الزائد لأنه أبيح للضرورة فيتقيد بها',['يجوز الزائد ما دام بنية الخطبة قائمة','يجوز الزائد بشرط حضور محرمها معها','يكره الزائد ولا يحرم لأنه مباح'],'لو اكتفى الخاطب بالنظر مرة حرم الزائد لأنه أبيح للضرورة.','ص٥');
-  Q(35,'ما الخلاصة التي ينتهي إليها الملف في الخلاف في المسألة؟','الخلاف موجود اسماً فقط وغير موجود حقيقة',['الخلاف قوي وحقيقي بين المذاهب كلها اليوم','الخلاف محصور في المذهب الحنفي وحده دون غيره','الخلاف موجود حقيقة لكنه غير معتبر عند أحد'],'«الخلاف موجود اسماً فقط» ولكنه غير موجود حقيقة.','ص٦');
+  const B=[];const cnt={};
+  const nid=u=>{cnt[u]=(cnt[u]||0)+1;return `${u}-${cnt[u]}`};
+  const R=(u,p)=>(UNITS.find(x=>x.id===u).part==='p1'?'ملخص الفتري':'ما بعد الفتري')+'، ص '+p;
+  const add=q=>B.push(q);
+  const gen=n=>n.replace(/^أبو /,'أبي '); /* حالة الجر */
+  const plainPair=ids=>ids.map(x=>ALL[x].name).join(' و');
+  /* اختيار من متعدد: (الوحدة، الصفحة، السؤال، الصحيح، الخطأ، الشرح، إضافات) */
+  const MC=(u,p,prompt,correct,wrongs,explain,x={})=>add({id:x.id||nid(u),unit:u,type:'mcq',prompt,options:[correct,...wrongs],correct,explain,ref:R(u,p),lv:2,...x});
+  const TF=(u,p,stmt,val,explain)=>add({id:nid(u),unit:u,type:'mcq',fixed:true,prompt:stmt,options:['صح','خطأ'],correct:val?'صح':'خطأ',explain,ref:R(u,p),lv:1});
+  const MULTI=(u,p,prompt,correct,wrongs,explain,x={})=>add({id:x.id||nid(u),unit:u,type:'multi',prompt,options:[...correct,...wrongs],correct,explain,ref:R(u,p),lv:2,...x});
+  const WHO=(u,p,prompt,ids,explain,x={})=>add({id:x.id||nid(u),unit:u,type:'text',mode:'names',prompt,ids,model:names(ids),explain,ref:R(u,p),lv:3,...x});
+  const TXT=(u,p,prompt,accept,explain,x={})=>add({id:x.id||nid(u),unit:u,type:'text',mode:'exact',prompt,accept,model:accept[0],explain,ref:R(u,p),lv:3,...x});
+
+  /* ---------- ١: التمهيد والقراء والرواة ---------- */
+  let u='u1';
+  MC(u,'١','ما اسم الإمام الشاطبي؟','أبو محمد القاسم بن فِيرُّه بن خلف بن أحمد',['أبو عبد الله محمد بن أبي العاص بن خلف','أبو عمرو عثمان بن سعيد الداني الأندلسي','أبو بكر عاصم بن أبي النجود الأسدي'],'ونُسب إلى شاطبة، وهي في الأندلس.');
+  MC(u,'١','متى وُلد الشاطبي؟','سنة ٥٣٨ هـ',['سنة ٥٩٠ هـ','سنة ٤٣٨ هـ','سنة ٥٨٣ هـ'],'وُلد ضريراً سنة ٥٣٨ هـ في مدينة شاطبة.',{lv:1});
+  MC(u,'١','متى توفي الشاطبي، وأين دُفن؟','سنة ٥٩٠ هـ في القاهرة',['سنة ٥٣٨ هـ في شاطبة','سنة ٥٩٠ هـ في بلنسية','سنة ٥٨٠ هـ في دمشق'],'توفي سنة ٥٩٠ هـ في القاهرة ودُفن فيها.');
+  MC(u,'١','أين تقع شاطبة التي يُنسب إليها الناظم؟','في الأندلس',['في مصر','في الشام','في العراق'],'الشاطبي نسبة إلى شاطبة، وهي في الأندلس.',{lv:1});
+  MC(u,'١','إلى أين انتقل الشاطبي بعد أن تجاوز الثلاثين؟','إلى مصر، وسكن فيها إلى آخر عمره',['إلى مكة، وسكن فيها إلى آخر عمره','إلى دمشق، ثم رجع إلى شاطبة','إلى المدينة، ثم رجع إلى شاطبة'],'عاش في شاطبة حتى تجاوز الثلاثين، ثم انتقل إلى مصر.');
+  MC(u,'١','ما الكتاب الذي عرضه الشاطبي في بلنسية؟','التيسير لأبي عمرو الداني',['التيسير لمحمد بن أبي العاص','الطيبة لأبي عمرو الداني','الشاطبية لابن غلبون'],'رحل إلى بلنسية فعرض بها كتاب التيسير لأبي عمرو الداني.');
+  MC(u,'١','على من قرأ الشاطبي القراءات؟','أبو عبد الله محمد بن أبي العاص',['أبو عمرو عثمان الداني','يحيى اليزيدي','طاهر بن غلبون'],'قرأ على شيخه أبي عبد الله محمد بن أبي العاص، ثم رحل إلى بلنسية.');
+  MC(u,'١','ما الحكمة من إنزال القرآن على سبعة أحرف؟','التخفيف والتيسير على الأمة',['تمييز القراء السبعة عن غيرهم','زيادة عدد السور والآيات','حفظ لهجة واحدة من لهجات العرب'],'الحكمة: التخفيف والتيسير على الأمة.',{lv:1});
+  MC(u,'١','ما المراد بالأحرف السبعة؟','الأوجه التي يقع فيها التغاير والاختلاف',['القراءات السبع المنسوبة إلى الأئمة','الحروف التي يبدأ بها رمز كل قارئ','سبع نسخ كُتبت من المصحف'],'هي الأوجه التي يقع فيها التغاير والاختلاف.');
+  TF(u,'١','المقصود بالأحرف السبعة هو القراءات السبع نفسها.',false,'القراءات السبع جزء من الأحرف السبعة التي أُنزل بها القرآن.');
+  MC(u,'١','لماذا نُسبت القراءات إلى أئمة القراء؟','نسبة اشتهار، لا اختراع وابتداع',['نسبة اختراع، لأنهم وضعوها باجتهادهم','لأنهم أول من كتب المصحف','لأن كل إمام نزلت عليه قراءة بلده'],'نُسبت إليهم نسبة اشتهار، لا اختراع وابتداع.');
+  TF(u,'١','وُلد الشاطبي ضريراً.',true,'وُلد ضريراً سنة ٥٣٨ هـ.');
+  READERS.forEach(r=>{
+    MC(u,r.id==='hamza'||r.id==='kisai'?'٢':'١',`ما نسبة الإمام ${gen(r.name)}؟`,r.nisba,pick(['المدني','المكي','البصري','الشامي','الكوفي'],3,[r.nisba]),`${r.name} ${r.nisba}.`,{id:'u1-nisba-'+r.id,lv:1});
+  });
+  const VIA={nafi:0,asim:0,kisai:0,abuamr:1,hamza:1,ibnkathir:2,ibnamir:2};
+  const VT=['مباشرة بلا واسطة','بواسطة راوٍ واحد','بينهما وبينه أكثر من راوٍ'];
+  READERS.forEach(r=>{
+    const k=VIA[r.id];
+    MC(u,'٢',`كيف أخذ راويا ${gen(r.name)} القراءة عنه؟`,VT[k],VT.filter((_,i)=>i!==k),`${names(r.rawis)}: ${k===0?`أخذا عن ${gen(r.name)} مباشرة`:k===1?(r.id==='abuamr'?'أخذا عن يحيى اليزيدي عن أبي عمرو':'أخذا عن سليم عن حمزة'):`بينهما وبين ${gen(r.name)} أكثر من راوٍ`}.`,{id:'u1-via-'+r.id});
+    MC(u,'٢',`من راويا ${gen(r.name)}؟`,plainPair(r.rawis),pick(READERS.filter(o=>o.id!==r.id).map(o=>plainPair(o.rawis)),3),`راويا ${gen(r.name)}: ${names(r.rawis)}.`,{id:'u1-rawis-'+r.id,lv:1});
+    WHO(u,'٢',`اكتبي اسمي راويي ${gen(r.name)}`,r.rawis,`راويا ${gen(r.name)}: ${names(r.rawis)}.`,{id:'u1-trawis-'+r.id});
+  });
+  RAWIS.filter(w=>!w.id.startsWith('duri')).forEach(w=>{
+    MC(u,'٢',`«${w.name}» راوي أي قارئ؟`,ALL[w.of].name,pick(READERS.map(r=>r.name),3,[ALL[w.of].name]),`${w.name} راوي ${gen(ALL[w.of].name)}.`,{id:'u1-of-'+w.id,lv:1});
+  });
+  MC(u,'٢','أي الرواة روى عن قارئين من السبعة؟','الدوري',['السوسي','حفص','خلف'],'الدوري روى عن أبي عمرو وعن الكسائي.');
+  MC(u,'٢','من الواسطة بين أبي عمرو وراوييه؟','يحيى اليزيدي',['سليم','أبو نشيط','محمد بن أبي العاص'],'الدوري والسوسي عن يحيى اليزيدي عن أبي عمرو.');
+  MC(u,'٢','من الواسطة بين حمزة وراوييه؟','سليم',['يحيى اليزيدي','أبو نشيط','طاهر بن غلبون'],'خلف وخلاد عن سليم عن حمزة.');
+  MULTI(u,'٢','اختاري الرواة الذين أخذوا عن شيوخهم مباشرة بلا واسطة',['قالون','ورش','شعبة','أبو الحارث'],['البزي','هشام','خلف','السوسي'],'المرتبة الأولى: قالون وورش عن نافع، وشعبة وحفص عن عاصم، وأبو الحارث والدوري عن الكسائي.');
+  MULTI(u,'٢','اختاري الرواة الذين بينهم وبين شيوخهم أكثر من راوٍ',['البزي','قنبل','هشام','ابن ذكوان'],['السوسي','خلاد','ورش','حفص'],'المرتبة الثالثة: البزي وقنبل عن ابن كثير، وهشام وابن ذكوان عن ابن عامر.');
+  MC(u,'٢','من القارئان اللذان ذكر الناظم أنهما من صميم العرب؟','أبو عمرو وابن عامر',['نافع وابن كثير','عاصم وحمزة','الكسائي وابن عامر'],'وباقي القراء أحاط بهم ولاء العجم لكونهم وُلدوا في بلادهم.');
+  WHO(u,'٢','اكتبي القارئين اللذين هما من صميم العرب',['abuamr','ibnamir'],'أبو عمرو المازني وابن عامر اليحصبي.');
+  MC(u,'١','أيّ القراء ذكر الملخص أنه تابعي؟','ابن عامر',['نافع','أبو عمرو','الكسائي'],'عبد الله بن عامر اليحصبي، أقام في دمشق، وهو تابعي.');
+  MC(u,'١','أين أقام الإمام ابن عامر؟','دمشق',['مكة','المدينة','الكوفة'],'ابن عامر الشامي أقام في دمشق.',{lv:1});
+  MC(u,'٢','ما يُنسب إلى الأئمة يُسمى:','قراءة',['رواية','طريقاً','وجهاً'],'مثل: قراءة نافع.',{lv:1});
+  MC(u,'٢','ما يُنسب إلى الرواة يُسمى:','رواية',['قراءة','طريقاً','وجهاً'],'مثل: رواية قالون.',{lv:1});
+  MC(u,'٢','ما يُنسب إلى راوي الراوي يُسمى:','طريقاً',['قراءة','رواية','وجهاً'],'مثل: طريق أبي نشيط من رواية قالون.',{lv:1});
+  MC(u,'٢','«أبو نشيط عن قالون» يُقال فيه:','طريق أبي نشيط',['قراءة أبي نشيط','رواية أبي نشيط','رمز أبي نشيط'],'أبو نشيط راوٍ عن الراوي، فهو طريق.');
+  MC(u,'٢','على ماذا يُطلق «الطريق» أيضاً؟','على الكتاب الذي يُقرأ بمضمونه',['على البلد الذي أقام فيه القارئ','على الشيخ الذي قرأ عليه الإمام','على الرمز الذي وضعه الناظم'],'مثل: أقرأ لحفص من طريق الشاطبية أو من طريق الطيبة.');
+
+  /* ---------- ٢: الرموز الفردية ---------- */
+  u='u2';
+  const singles=[...READERS.map(r=>({id:r.id,sym:r.sym,role:'قارئ'})),...RAWIS.map(r=>({id:r.id,sym:r.sym,role:'راوي '+gen(ALL[r.of].name)}))];
+  const allSyms=singles.map(s=>s.sym);
+  singles.forEach(s=>{
+    const pool=singles.filter(o=>o.id!==s.id).map(o=>label(o.id));
+    MC(u,'٢',`لمن رمز الشاطبي بحرف «${s.sym}»؟`,label(s.id),pick(pool,3),`«${s.sym}» = ${label(s.id)} (${s.role}).`,{id:'u2-s2n-'+s.id,big:true,lv:1});
+    MC(u,'٢',`ما رمز «${label(s.id)}»؟`,s.sym,pick(allSyms,3,[s.sym]),`رمز ${label(s.id)} هو «${s.sym}».`,{id:'u2-n2s-'+s.id,lv:1});
+    TXT(u,'٢',`اكتبي رمز «${label(s.id)}»`,[s.sym],`رمز ${label(s.id)} هو «${s.sym}».`,{id:'u2-tn2s-'+s.id});
+    WHO(u,'٢',`اكتبي من رمزه «${s.sym}»`,[s.id],`«${s.sym}» = ${label(s.id)}.`,{id:'u2-ts2n-'+s.id});
+  });
+  READERS.forEach(r=>MC(u,'٢',`أي كلمة من كلمات الرموز فيها رمز ${gen(r.name)} وراوييه؟`,r.word,pick(READERS.map(o=>o.word),3,[r.word]),`${r.word}: ${r.sym} = ${r.name}، ثم ${r.rawis.map(x=>ALL[x].sym+' = '+label(x)).join('، ')}.`,{id:'u2-word-'+r.id}));
+  MC(u,'٢','الدوري له رمزان: «ط» و«ت». ما الفرق بينهما؟','«ط» دوري أبي عمرو، و«ت» دوري الكسائي',['«ط» دوري الكسائي، و«ت» دوري أبي عمرو','«ط» في الأصول، و«ت» في الفرش','«ط» عند الوصل، و«ت» عند الوقف'],'حطي لأبي عمرو وراوييه، ورست للكسائي وراوييه.');
+  MC(u,'٢','الرمز الفردي الحرفي هو:','ما يدل فيه الحرف على قارئ واحد أو راوٍ واحد',['ما يدل فيه الحرف على أكثر من قارئ','ما تدل فيه الكلمة على أكثر من قارئ','ما يُذكر فيه اسم القارئ صريحاً'],'مثل حروف: أبج دهز حطي كلم نصع فضق رست.');
+  TF(u,'٢','الرمز «ب» يدل على نافع بروايتيه.',false,'«ب» لقالون وحده، أما نافع فرمزه «أ».');
+  TF(u,'٢','الرمز «ه» للبزي.',true,'دهز: د ابن كثير، ه البزي، ز قنبل.');
+  TF(u,'٢','الرمز «ي» لهشام.',false,'«ي» للسوسي، وهشام رمزه «ل».');
+  TF(u,'٢','الرمز «ع» لحفص، والرمز «ص» لشعبة.',true,'نصع: ن عاصم، ص شعبة، ع حفص.');
+
+  /* ---------- ٣: الرموز الجماعية ومنهج الناظم ---------- */
+  u='u3';
+  GROUPS.forEach(g=>{
+    const others=GROUPS.filter(o=>o.sym!==g.sym), ex=`«${g.sym}» (رمز ${g.kind}) = ${g.desc}.`;
+    MC(u,'٣',`ماذا يعني الرمز «${g.sym}»؟`,g.desc,pick(others.map(o=>o.desc),3),ex,{id:'u3-s2m-'+g.sym,big:true,lv:1});
+    MC(u,'٣',`ما الرمز الدال على: ${g.desc}؟`,g.sym,pick(others.map(o=>o.sym),3),ex,{id:'u3-m2s-'+g.sym,lv:1});
+    const ml=g.m.map(label), pool=[...READERS.map(r=>r.id),'shuba','hafs'].filter(x=>!g.m.includes(x)).map(label);
+    MULTI(u,'٣',`اختاري كل من يشملهم الرمز «${g.sym}»`,ml,pick(pool,Math.min(4,7-ml.length+1)),ex,{id:'u3-multi-'+g.sym});
+    WHO(u,'٣',`اكتبي من يشملهم الرمز «${g.sym}»`,g.m,ex,{id:'u3-ts2m-'+g.sym,model:g.desc,special:g.sym==='خ'?['عدا نافع','غير نافع','الا نافع','سوى نافع']:null});
+    TXT(u,'٣',`اكتبي الرمز الدال على: ${g.desc}`,[g.sym],ex,{id:'u3-tm2s-'+g.sym});
+    const out=pick(READERS.map(r=>r.id).filter(x=>!g.m.includes(x)),1)[0];
+    if(g.m.length>=3)MC(u,'٣',`أيّ هؤلاء ليس من «${g.sym}»؟`,label(out),pick(g.m,3).map(label),`${ex} و${label(out)} ليس منهم.`,{id:'u3-odd-'+g.sym});
+  });
+  MC(u,'٣','من هم الكوفيون الثلاثة؟','عاصم وحمزة والكسائي',['عاصم وحمزة وابن عامر','حمزة والكسائي ونافع','عاصم والكسائي وأبو عمرو'],'ورمزهم «ث».',{lv:1});
+  MC(u,'٣','ما الفرق بين «صحبة» و«صحاب»؟','صحبة فيها شعبة، وصحاب فيها حفص',['صحبة فيها حفص، وصحاب فيها شعبة','صحبة فيها نافع، وصحاب فيها ابن كثير','صحبة فيها خلف، وصحاب فيها خلاد'],'كلاهما يشمل حمزة والكسائي، ويزيد صحبة شعبة وصحاب حفصاً.');
+  MC(u,'٣','«نفر» = «حقّ» + ؟','ابن عامر',['نافع','عاصم','حمزة'],'حق: ابن كثير وأبو عمرو. ونفر: حق + ابن عامر.');
+  MC(u,'٣','«سما» = «حقّ» + ؟','نافع',['ابن عامر','عاصم','الكسائي'],'سما: نافع وابن كثير وأبو عمرو.');
+  MC(u,'٣','«حصن» = «ث» + ؟','نافع',['ابن كثير','ابن عامر','أبو عمرو'],'حصن: نافع والكوفيون الثلاثة.');
+  MC(u,'٢','حروف «ث خ ذ ظ غ ش» من أي نوع من الرموز؟','جماعية حرفية',['فردية حرفية','جماعية كلمية','فردية كلمية'],'لأن الحرف الواحد منها يدل على أكثر من قارئ.');
+  MC(u,'٢','أيّ هذه رمز جماعي كلمي؟','حرميّ',['ذ','ش','غ'],'الكلمية: صحبة، صحاب، عمّ، سما، حقّ، نفر، حرميّ، حصن.',{lv:1});
+  MC(u,'٣','معنى «جَعَلْتُ أَبَا جَادٍ عَلَى كُلِّ قَارِئٍ»:','جعل حروف أبجد رموزاً دالة على القراء ورواتهم',['جعل القراء مرتبين على سنوات وفاتهم','رتّب أبواب المنظومة على حروف أبجد','جعل لكل قارئ بيتاً مستقلاً في أول الباب'],'أي جعل حروف «أبج دهز …» رموزاً للقراء ورواتهم.');
+  MC(u,'٣','ما وظيفة الواو بعد ذكر رموز القراء في النظم؟','تفصل بين الكلمة والتي بعدها، وليست رمزاً لأحد',['ترمز لورش إذا جاءت في أول الكلمة','ترمز للقراء السبعة إذا اتفقوا','تعطف قارئاً جديداً على الرمز السابق'],'«متى تنقضي آتيك بالواو فيصلا».');
+  MC(u,'٣','ما الترتيب الذي يسير عليه الناظم في النظم؟','الكلمة القرآنية، ثم رموز القراء، ثم الواو الفاصلة',['رموز القراء، ثم الواو الفاصلة، ثم الكلمة القرآنية','الواو الفاصلة، ثم رموز القراء، ثم الكلمة القرآنية','الكلمة القرآنية، ثم الواو الفاصلة، ثم رموز القراء'],'«ومن بعد ذكري الحرف أُسمي رجاله، متى تنقضي آتيك بالواو فيصلا».');
+  MC(u,'٣','متى يترك الناظم الواو الفاصلة؟','إذا كانت الكلمات لا يلتبس أمرها إذا اتصلت',['إذا كان الرمز جماعياً كلمياً','إذا جاءت الكلمة في آخر البيت','إذا ذُكر القارئ باسمه الصريح'],'«سوى أحرف لا ريبة في اتصالها».');
+  MC(u,'٣','معنى «وَبِاللَّفْظِ أَسْتَغْنِي عَنِ الْقَيْدِ إِنْ جَلَا»:','يذكر الكلمة بلا تقييد إذا كان لفظها واضحاً',['يذكر الرمز ويترك الكلمة القرآنية','يكرر الرمز ليتمم قافية البيت','يذكر اسم القارئ بدلاً من رمزه'],'مثل «ويدعون نجم حافظ»، فلم يقيد لفظ «يدعون» بالغيب.');
+  MC(u,'٣','لماذا قد يكرر الناظم الرمز، نحو «حلا حلا»؟','لأمر عارض، كتزيين اللفظ أو تتميم القافية',['ليدل على أن للقارئ وجهين في الكلمة','ليدل على أن الراويين اتفقا فيها','ليدل على انتهاء المسألة وبدء غيرها'],'«ورُبّ مكان كرّر الحرف قبلها لما عارض».');
+  MC(u,'٤','أين تأتي الكلمة القرآنية مع الرموز الجماعية الكلمية؟','قبل الرمز أو بعده',['قبل الرمز دائماً','بعد الرمز دائماً','في بيت مستقل عنه'],'مثل «وصحبة يصرف» و«من يرتدد عم».');
+  MC(u,'٤','متى يسمي الناظم القارئ أو الراوي باسمه الصريح في الباب كله؟','إذا انفرد بمذهب اختص به من الأصول',['إذا كان من القراء الكوفيين','إذا وافقه أكثر القراء','إذا كانت الكلمة من فرش الحروف'],'وقد يذكر اسمه أو كنيته أو نسبه إذا تيسر له ذلك في النظم.');
+
+  /* ---------- ٤: البسملة ---------- */
+  u='u4';
+  MC(u,'٥','من يثبت البسملة بين كل سورتين؟','قالون والكسائي وعاصم وابن كثير',['ابن عامر وورش وأبو عمرو وحمزة','قالون وورش وعاصم وابن كثير','حمزة والكسائي وعاصم ونافع'],'إلا بين الأنفال والتوبة.');
+  MC(u,'٥','من المرموز لهم في هذا البيت؟','قالون والكسائي وعاصم وابن كثير',['قالون والكسائي ونافع والدوري','البزي والكسائي وعاصم وابن عامر','قالون وقنبل وعاصم وابن كثير'],'ب: قالون، ر: الكسائي، ن: عاصم، د: ابن كثير.',{verse:'وَبَسْمَلَ بَيْنَ السُّورَتَيْنِ بِسُنَّةٍ … رِجَالٌ نَمَوْهَا دِرْيَةً وَتَحَمُّلَا'});
+  MC(u,'٥','من المقصود في هذا الشطر؟','حمزة',['الكسائي','ورش','ابن عامر'],'الفاء في «فصاحة» رمز حمزة، وله الوصل بلا بسملة.',{verse:'وَوَصْلُكَ بَيْنَ السُّورَتَيْنِ فَصَاحَةٌ'});
+  MC(u,'٥','من المقصود في هذا الشطر؟','ابن عامر وورش وأبو عمرو',['الكسائي وقالون وأبو عمرو','ابن عامر وقالون وحمزة','ابن كثير وورش وعاصم'],'ك: ابن عامر، ج: ورش، ح: أبو عمرو.',{verse:'وَصِلْ وَاسْكُتَنْ كُلٌّ جَلَايَاهُ حَصَّلَا'});
+  MC(u,'٥','ما مذهب حمزة بين السورتين؟','الوصل بلا بسملة',['السكت بلا بسملة','إثبات البسملة','الأوجه الثلاثة'],'«ووصلك بين السورتين فصاحة».',{lv:1});
+  MC(u,'٥','من ورد عنهم ثلاثة أوجه بين السورتين؟','ابن عامر وورش وأبو عمرو',['قالون والكسائي وعاصم','حمزة والكسائي وخلف','ابن كثير وقالون وعاصم'],'الأوجه: البسملة، والوصل بلا بسملة، والسكت بلا بسملة.');
+  MC(u,'٥','ما الأوجه الثلاثة لابن عامر وورش وأبي عمرو بين السورتين؟','البسملة، والوصل بلا بسملة، والسكت بلا بسملة',['البسملة، والوصل مع البسملة، والقطع مع التنفس','السكت مع البسملة، والوصل معها، والوقف معها','الوصل بلا بسملة، والإدغام، والإظهار'],'والبسملة لا تكون بين الأنفال وبراءة.');
+  MC(u,'٥','ما الوجه المقدم لابن عامر وورش وأبي عمرو؟','السكت',['البسملة','الوصل','الوقف مع التنفس'],'«وسكتهم المختار دون تنفس».',{lv:1});
+  MC(u,'٥','لماذا اختير السكت لأصحاب الأوجه الثلاثة؟','لما فيه من التنبيه على انتهاء السورة',['لأنه ورد به نص صريح عنهم','لأنه أسهل على القارئ في التنفس','لأن البسملة ممنوعة عندهم'],'ويكون السكت بلا تنفس.');
+  MC(u,'٥','كيف يكون السكت بين السورتين؟','بلا تنفس',['بتنفس قصير','بتنفس طويل','بتنفس مع البسملة'],'«دون تنفس».',{lv:1});
+  TF(u,'٥','الأوجه الثلاثة عن ابن عامر وورش وأبي عمرو ورد بها نص صريح عنهم.',false,'لم يرد بها نص صريح، وإنما هي اختيار أهل الأداء عنهم.');
+  TF(u,'٥','لا خلاف بين القراء في البسملة في بداية السورة (غير براءة).',true,'الخلاف يقع بين السورتين فقط.');
+  MC(u,'٥','ما حكم البسملة عند الابتداء بأول سورة غير براءة؟','لا بد منها لكل القراء',['لا بد منها لقالون وابن كثير وحدهما','القارئ مخيّر فيها','تُترك لحمزة'],'«ولا بد منها في ابتدائك سورة سواها».');
+  MC(u,'٥','ما حكم البسملة عند الابتداء من وسط السورة؟','القارئ مخيّر بين الإتيان بها وتركها',['لا بد منها لكل القراء','ممنوعة عند كل القراء','لا بد منها لحمزة وحده'],'«وفي الأجزاء خيّر من تلا».');
+  MC(u,'٥','ما حكم البسملة في أول سورة براءة؟','لا يبسمل فيها أحد من القراء',['يبسمل فيها كل القراء','يبسمل فيها قالون وعاصم','القارئ مخيّر فيها'],'«لتنزيلها بالسيف لست مبسملا».',{lv:1});
+  MC(u,'٥','لماذا تُترك البسملة في أول براءة؟','لأنها نزلت بالسيف، والبسملة رحمة وأمان',['لأنها مكية، والبسملة في المدني فقط','لأنها قصيرة لا تحتاج إلى فصل','لأنه لم يرد فيها خلاف بين القراء'],'فيها تهديد ووعيد للكفار والمنافقين، فلا تناسب بين الأمان والسيف.');
+  MC(u,'٥','إذا وقف القارئ على آخر السورة وأخذ النفس، ثم ابتدأ السورة التالية (غير براءة)، فالبسملة:','لا بد منها لكل القراء',['على الخلاف المذكور بين السورتين','ممنوعة لحمزة','جائزة لورش فقط'],'الخلاف المذكور يكون حال الوصل بين السورتين في نفس واحد.',{lv:3});
+  MC(u,'٦','ما الأوجه الجائزة بين الأنفال وبراءة؟','الوصل، والسكت، والوقف، وكلها بلا بسملة',['الوصل والسكت بلا بسملة، والوقف مع البسملة','البسملة لمن مذهبه البسملة، والوصل لحمزة','الوقف فقط مع أخذ النفس لكل القراء'],'ثلاثة أوجه لكل القراء، وكلها بلا بسملة.');
+  MC(u,'٦','أيّ هذه الأوجه لا يجوز بين السورتين لمن يبسمل؟','وصل آخر السورة بالبسملة ثم الوقف عليها',['فصل الجميع: آخر السورة والبسملة وأول التالية','فصل آخر السورة، ووصل البسملة بأول التالية','وصل الجميع: آخر السورة والبسملة وأول التالية'],'«ومهما تصلها مع أواخر سورة فلا تقفن الدهر فيها».',{lv:3});
+  MC(u,'٦','كم وجهاً جائزاً بين السورتين لمن يبسمل؟','ثلاثة',['اثنان','أربعة','واحد'],'فصل الجميع، ووصل البسملة بأول التالية، ووصل الجميع.',{lv:1});
+  MULTI(u,'٥','اختاري من يثبت البسملة بين السورتين قولاً واحداً',['قالون','الكسائي','عاصم','ابن كثير'],['حمزة','ورش','ابن عامر','أبو عمرو'],'«بسنة رجال نموها درية».');
+  WHO(u,'٥','اكتبي من له الوصل بين السورتين بلا بسملة قولاً واحداً',['hamza'],'حمزة يصل بين كل سورتين بلا بسملة.');
+  WHO(u,'٥','اكتبي من لهم الأوجه الثلاثة بين السورتين',['ibnamir','warsh','abuamr'],'ابن عامر وورش وأبو عمرو.');
+  WHO(u,'٥','اكتبي من يثبتون البسملة بين كل سورتين',['qalun','kisai','asim','ibnkathir'],'قالون والكسائي وعاصم وابن كثير.');
+
+  /* ---------- ٥: سورة أم القرآن ---------- */
+  u='u5';
+  MC(u,'٦','من قرأ {مالك يوم الدين} بإثبات الألف؟','الكسائي وعاصم',['حمزة وعاصم','نافع وابن كثير','الكسائي وحمزة'],'«راويه ناصر»: ر الكسائي، ن عاصم.');
+  MC(u,'٦','كيف قرأ باقي القراء غير الكسائي وعاصم {مالك}؟','{ملك} بحذف الألف',['{مالك} بإثبات الألف','{مليك} بزيادة ياء','{ملاك} بألف بعد اللام'],'حذفوا الألف.',{lv:1});
+  MC(u,'٦','من المرموز لهم في هذا الشطر؟','الكسائي وعاصم',['الكسائي ونافع','قالون وعاصم','قنبل وعاصم'],'ر: الكسائي، ن: عاصم.',{verse:'وَمَالِكِ يَوْمِ الدِّينِ رَاوِيهِ نَاصِرٌ'});
+  MC(u,'٦','من قرأ {سراط} و{السراط} بالسين؟','قنبل',['البزي','خلف','خلاد'],'«وعند سراط والسراط لقنبلا»، حيثما ورد في القرآن.');
+  MC(u,'٦','كيف قرأ خلف {الصراط}؟','بإشمام الصاد صوت الزاي في جميع المواضع',['بإشمام الصاد صوت الزاي في الموضع الأول فقط','بالسين الخالصة في جميع المواضع','بالصاد الخالصة في جميع المواضع'],'الإشمام هنا: خلط صوت الصاد بالزاي.');
+  MC(u,'٦','كيف قرأ خلاد {الصراط}؟','بالإشمام في أول موضع من الفاتحة، وبالصاد في الباقي',['بالإشمام في جميع مواضع القرآن مثل خلف','بالسين في أول موضع من الفاتحة، وبالصاد في الباقي','بالصاد في أول موضع من الفاتحة، وبالإشمام في الباقي'],'«واشمم لخلاد الأولا».');
+  MC(u,'٦','ما المقصود بإشمام الصاد في {الصراط}؟','خلط صوت الصاد بالزاي',['خلط حركة الضمة بالكسرة','ضم الشفتين بلا صوت','إبدال الصاد سيناً خالصة'],'وهو مذهب خلف عن حمزة، وخلاد في الموضع الأول.',{lv:1});
+  MC(u,'٦','كيف قرأ حمزة {عليهم، إليهم، لديهم}؟','بضم الهاء وصلاً ووقفاً',['بضم الهاء وصلاً، وكسرها وقفاً','بكسر الهاء وصلاً، وضمها وقفاً','بكسر الهاء وصلاً ووقفاً'],'«جميعاً بضم الهاء وقفاً وموصلا».');
+  MC(u,'٦','ميم الجمع هي:','ميم ساكنة زائدة عن بنية الكلمة تدل على الجماعة',['ميم أصلية من بنية الكلمة تأتي بعد هاء','ميم مشددة في آخر الفعل تدل على التوكيد','كل ميم ساكنة تأتي قبل همزة القطع'],'وحالتها: لا توصل قبل ساكن، وتوصل قبل متحرك.');
+  MC(u,'٦','ما مذهب ابن كثير في ميم الجمع قبل متحرك؟','الصلة قولاً واحداً بمقدار حركتين',['الصلة وعدمها','الصلة ست حركات قبل همزة القطع فقط','الإسكان قولاً واحداً'],'سواء أتى بعدها همز أو غيره.');
+  MC(u,'٦','ما مذهب قالون في ميم الجمع قبل متحرك؟','الصلة وعدمها',['الصلة قولاً واحداً بمقدار حركتين','الصلة ست حركات قبل همزة القطع فقط','الإسكان قولاً واحداً'],'«وقالون بتخييره جلا».');
+  MC(u,'٦','ما مذهب ورش في ميم الجمع؟','الصلة ست حركات قبل همزة القطع فقط',['الصلة حركتين قبل كل متحرك','الصلة وعدمها قبل كل متحرك','الإسكان قولاً واحداً'],'«ومن قبل همز القطع صلها لورشهم». وغير الهمزة لا يضمها ولا يصلها.');
+  MC(u,'٦','إذا وصل قالون ميم الجمع وبعدها همز، فمقدار الصلة:','حركتان أو أربع',['حركتان فقط','ست حركات','أربع أو ست'],'وإذا أتى بعدها غير الهمز وصلها بمقدار حركتين.',{lv:3});
+  MC(u,'٦','ما مذهب بقية القراء (غير ابن كثير وقالون وورش) في ميم الجمع قبل متحرك؟','الإسكان قولاً واحداً',['الصلة قولاً واحداً','الصلة وعدمها','الصلة قبل الهمز فقط'],'«وأسكنها الباقون».',{lv:1});
+  MC(u,'٦','الأصل في ميم الجمع إذا أتى بعدها حرف ساكن وصلاً:','بالضم بلا صلة لكل القراء',['بالضم مع الصلة لابن كثير وحده','بالإسكان لكل القراء','بالصلة ست حركات لورش'],'تُضم تخلصاً من التقاء الساكنين. ويُستثنى أبو عمرو إذا سبقتها هاء قبلها كسر أو ياء ساكنة.');
+  MC(u,'٧','كيف يقرأ أبو عمرو نحو {عليهم القتال} وصلاً؟','بكسر الهاء والميم',['بضم الهاء والميم','بكسر الهاء وضم الميم','بضم الهاء وكسر الميم'],'يكسر الميم تبعاً لكسر الهاء قبلها.');
+  MC(u,'٧','كيف يقرأ حمزة والكسائي نحو {بهم الأسباب} وصلاً؟','بضم الهاء والميم',['بكسر الهاء والميم','بكسر الهاء وضم الميم','بضم الهاء وكسر الميم'],'«وفي الوصل كسر الهاء بالضم شمللا».');
+  MC(u,'٧','كيف يقرأ باقي القراء (غير أبي عمرو وحمزة والكسائي) نحو {بهم الأسباب} وصلاً؟','بكسر الهاء وضم الميم',['بضم الهاء والميم','بكسر الهاء والميم','بضم الهاء وكسر الميم'],'باقي القراء: كسر الهاء وضم الميم وصلاً.');
+  MC(u,'٧','كيف يقف القراء على نحو {بهم} من {بهم الأسباب}؟','بكسر الهاء وسكون الميم لكل القراء',['بضم الهاء وسكون الميم لحمزة والكسائي','بكسر الهاء والميم لأبي عمرو','بكسر الهاء وضم الميم للباقين'],'ويُستثنى حمزة في {عليهم، إليهم، لديهم} فقط، فيضم الهاء وقفاً ووصلاً.',{lv:3});
+  MC(u,'٧','كيف يقف حمزة على {عليهم}؟','بضم الهاء وسكون الميم',['بكسر الهاء وسكون الميم','بضم الهاء والميم','بكسر الهاء والميم'],'حمزة يضم هاء الكلمات الثلاث وقفاً ووصلاً.');
+  MC(u,'٦','متى يصل ورش ميم الجمع؟','إذا كان بعدها همزة قطع',['إذا كان بعدها همزة وصل','إذا كان بعدها أي متحرك','إذا كان بعدها حرف ساكن'],'وتكون الصلة ست حركات.',{lv:1});
+  TF(u,'٦','روى قنبل {الصراط} بالسين في الفاتحة فقط.',false,'بالسين حيثما ورد في القرآن.');
+  TF(u,'٦','كسر الهاء في {عليهم} قبل متحرك هو قراءة غير حمزة.',true,'قرأ حمزة بالضم، وغيره بالكسر.');
+  WHO(u,'٦','اكتبي من قرأ {مالك} بإثبات الألف',['asim','kisai'],'الكسائي وعاصم.');
+  WHO(u,'٦','اكتبي من قرأ {السراط} بالسين',['qunbul'],'قنبل عن ابن كثير.');
+  WHO(u,'٦','اكتبي من قرأ {الصراط} بالإشمام في جميع المواضع',['khalaf'],'خلف، أما خلاد ففي الموضع الأول من الفاتحة فقط.');
+  WHO(u,'٦','اكتبي من يضم الهاء في {عليهم، إليهم، لديهم} وصلاً ووقفاً',['hamza'],'حمزة.');
+  WHO(u,'٧','اكتبي من يضم الهاء والميم وصلاً في نحو {بهم الأسباب}',['hamza','kisai'],'حمزة والكسائي، ورُمز لهما بالشين في «شمللا».');
+  WHO(u,'٧','من المقصود بـ«فتى العلا» في باب ميم الجمع؟ اكتبي اسمه',['abuamr'],'فتى العلا: أبو عمرو.');
+
+  /* ---------- ٦: الإدغام الكبير ---------- */
+  u='u6';
+  MC(u,'٧','الإدغام لغةً:','الإدخال',['الزيادة','الإظهار','الإخفاء'],'واصطلاحاً: النطق بالحرفين حرفاً واحداً مشدداً.',{lv:1});
+  MC(u,'٧','الإدغام اصطلاحاً:','النطق بالحرفين حرفاً واحداً مشدداً',['النطق بالحرفين مع بقاء الغنة بينهما','نقل حركة الحرف الأول إلى الثاني','إخراج كل حرف من مخرجه بلا غنة'],'ولغةً: الإدخال.');
+  MC(u,'٧','في الإدغام الكبير يكون الحرفان:','متحركين',['ساكنين','الأول ساكناً والثاني متحركاً','الأول متحركاً والثاني ساكناً'],'أما الصغير فالأول ساكن والثاني متحرك.',{lv:1});
+  MC(u,'٧','لماذا سُمي الإدغام الكبير كبيراً؟','لكثرة العمل فيه، وقيل: لكثرة وروده في القرآن',['لأن كل القراء السبعة قرؤوا به في القرآن','لأنه يقع في الكلمات الكبيرة دون القصيرة','لأن الحرف المدغم فيه يُمد ست حركات'],'لأننا نسكّن الحرف الأول ثم ندغمه في الثاني.');
+  MC(u,'٧','ما أقوى أسباب الإدغام؟','التماثل',['التجانس','التقارب','التباعد'],'الأسباب: التماثل والتجانس والتقارب.',{lv:1});
+  MC(u,'٧','من الذي اختص بالإدغام الكبير عن أبي عمرو؟','السوسي',['الدوري','يحيى اليزيدي','قالون'],'وذكر الشاطبي أبا عمرو من باب نسبة الحكم للشيخ.',{lv:1});
+  MC(u,'٧','لماذا نسب الشاطبي الإدغام الكبير إلى أبي عمرو؟','من باب نسبة الحكم إلى الشيخ',['لأن الدوري والسوسي اتفقا عليه','لأن السوسي لم يدغم إلا في كلمتين','لأن أبا عمرو وحده من صميم العرب'],'والصحيح أن الذي اختص به عنه هو السوسي.');
+  MC(u,'٧','ما الكلمتان اللتان أدغم فيهما السوسي المثلين في كلمة واحدة؟','{مناسككم} و{سلككم}',['{بشرككم} و{وجوههم}','{يرزقكم} و{خلقكم}','{مناسككم} و{بشرككم}'],'{فإذا قضيتم مناسككم} في البقرة، و{ما سلككم في سقر} في المدثر.');
+  MC(u,'٧','ما حكم {بشرككم} و{في وجوههم}؟','الإظهار لكل القراء',['الإدغام للسوسي','الوجهان للسوسي','الإدغام لأبي عمرو براوييه'],'«وباقي الباب ليس معولا».');
+  MC(u,'٧','إذا التقى مثلان متحركان في كلمتين فإن السوسي:','يدغم الأول في الثاني',['يظهرهما مطلقاً','يدغم الكاف في الكاف فقط','يخفي الأول مع الغنة'],'نحو {يعلم ما بين أيديهم}، ما لم يوجد مانع.');
+  MC(u,'٧','إذا سبق الحرفَ المدغم حرف مد أو لين، نحو {فيه هدى}، فللسوسي:','القصر والتوسط والإشباع',['القصر فقط','الإشباع فقط','القصر والتوسط فقط'],'مثل المد العارض للسكون.');
+  const man=[['{كنت تراباً}','تاء متكلم'],['{أفأنت تكره الناس}','تاء مخاطب'],['{واسع عليم}','منون'],['{فتم ميقات ربه}','مشدد']];
+  man.forEach(([w,m],i)=>MC(u,'٨',`ما المانع من الإدغام الكبير في ${w}؟`,`الأول ${m}`,man.filter((_,j)=>j!==i).map(x=>`الأول ${x[1]}`),`ففيه الإظهار لكل القراء، لأن الأول ${m}.`,{id:'u6-man-'+i}));
+  MULTI(u,'٨','اختاري موانع إدغام المثلين في كلمتين',['أن يكون الأول تاء متكلم','أن يكون الأول تاء مخاطب','أن يكون الأول منوناً','أن يكون الأول مشدداً'],['أن يكون قبل الأول متحرك','أن يكون الثاني مضموماً','أن يقعا في كلمتين'],'«إذا لم يكن تا مخبر أو مخاطب، أو المكتسي تنوينه أو مثقلا».');
+  MC(u,'٨','في المتقاربين في كلمة واحدة، يدغم السوسي:','القاف في الكاف بشرطين',['الكاف في القاف بشرطين','الجيم في الشين مطلقاً','القاف في الكاف مطلقاً'],'الشرطان: متحرك قبل القاف، وميم جمع بعد الكاف.');
+  MULTI(u,'٨','ما شرطا إدغام القاف في الكاف في كلمة واحدة؟',['أن يكون قبل القاف متحرك','أن يكون بعد الكاف ميم جمع'],['أن يكون قبل القاف ساكن','أن تكون الكاف مشددة','أن يكون بعد الكاف نون نسوة'],'مثل {يرزقكم} و{واثقكم} و{خلقكم}.');
+  MC(u,'٨','ما حكم {يرزقكم} للسوسي؟','الإدغام، لاجتماع الشرطين',['الإظهار، لسكون ما قبل القاف','الإظهار، لعدم ميم الجمع','الوجهان، والإدغام مقدم'],'قبل القاف متحرك، وبعد الكاف ميم جمع، فتُنطق كافاً مشددة.');
+  MC(u,'٨','ما حكم {ميثاقكم}؟','الإظهار، لسكون ما قبل القاف',['الإظهار، لعدم ميم الجمع','الإدغام، لاجتماع الشرطين','الوجهان، والإدغام مقدم'],'فقدت الشرط الأول.');
+  MC(u,'٨','ما حكم {نرزقك}؟','الإظهار، لعدم ميم الجمع بعد الكاف',['الإظهار، لسكون ما قبل القاف','الإدغام، لاجتماع الشرطين','الوجهان، والإدغام مقدم'],'فقدت الشرط الثاني.');
+  MC(u,'٨','ما حكم {إن طلقكن} في التحريم للسوسي؟','الإظهار والإدغام، والإدغام مقدم',['الإظهار والإدغام، والإظهار مقدم','الإدغام قولاً واحداً','الإظهار قولاً واحداً'],'الإظهار لعدم ميم الجمع، والإدغام لوجود نون النسوة المشددة بعد الكاف. و«أحق» تدل على تقديم الإدغام.');
+  MC(u,'٨','كم حرفاً يُدغم من المتقاربين والمتجانسين في كلمتين؟','ستة عشر',['أربعة عشر','عشرة','ثمانية'],'وهي أوائل كلمات البيت: «شفا لم تضق نفساً …».');
+  const mn2=[['{في ظلمات ثلاث}','منون'],['{خلقت طيناً}','تاء خطاب'],['{ولم يؤت سعة من المال}','مجزوم'],['{أشد ذكراً}','مشدد'],['{رجل رشيد}','منون'],['{الحق كمن}','مشدد']];
+  mn2.forEach(([w,m],i)=>MC(u,'٨',`لماذا امتنع الإدغام في ${w}؟`,`لأن الأول ${m}`,['منون','تاء خطاب','مجزوم','مشدد'].filter(x=>x!==m).map(x=>`لأن الأول ${x}`),`الأول ${m}، فحكمه الإظهار.`,{id:'u6-mn2-'+i}));
+  MC(u,'٩','في كم موضع يدغم السوسي الحاء في العين؟','موضع واحد: {فمن زحزح عن النار}',['كل حاء بعدها عين في القرآن','موضعان: {زحزح عن} و{المسيح عيسى}','لا يدغم الحاء في العين مطلقاً'],'وما عدا هذا الموضع فبالإظهار.');
+  MC(u,'٩','ما شرط إدغام القاف في الكاف والكاف في القاف في كلمتين؟','أن يسبقهما متحرك',['أن يسبقهما ساكن','أن يكون بعدهما ميم جمع','أن يكونا في كلمة واحدة'],'نحو {وخلق كل شيء} و{لك قصوراً}.');
+  MC(u,'٩','ما حكم {وفوق كل ذي علم عليم}؟','الإظهار، لسكون ما قبل القاف',['الإدغام، لأنهما متقاربان','الإظهار، لأن القاف مشددة','الإدغام، لأن قبل القاف متحرك'],'وكذلك {وتركوك قائماً}: الإظهار.');
+  MC(u,'٩','ما حكم {وتركوك قائماً} للسوسي؟','الإظهار',['الإدغام','الوجهان','الإخفاء'],'لأن ما قبل الكاف ساكن.');
+  const idg=[
+    ['ج','الجيم','في حرفين: التاء والشين',['في حرفين: السين والشين','في حرف واحد: الشين','في حرفين: الدال والتاء'],'مثل {أخرج شطأه}.','٩'],
+    ['س','السين','في حرفين: الزاي والشين',['في حرفين: الصاد والشين','في حرف واحد: الزاي','في حرفين: التاء والزاي'],'{وإذا النفوس زوجت} و{واشتعل الرأس شيباً}.','٩'],
+    ['ذ','الذال','في حرفين: السين والصاد',['في حرفين: السين والشين','في حرفين: الزاي والصاد','في حرف واحد: السين'],'{فاتخذ سبيله} و{ما اتخذ صاحبة}.','١٠'],
+    ['ث','الثاء','في خمسة أحرف',['في عشرة أحرف','في حرفين','في ثلاثة أحرف'],'التاء والسين والذال والشين والضاد.','٩'],
+    ['د','الدال','في عشرة أحرف',['في خمسة أحرف','في حرفين','في ستة عشر حرفاً'],'نحو {في المساجد تلك} و{وشهد شاهد} و{من بعد ذلك}.','٩'],
+    ['ن','النون','في حرفين: اللام والراء',['في حرفين: الميم والياء','في حرفين: اللام والميم','في حرف واحد: الراء'],'{تأذن ربك} و{تبين له}.','١٠']];
+  idg.forEach(([k,n,c,w,e,p])=>MC(u,p,`في كم حرف يدغم السوسي ${n} في كلمتين؟`,c,w,e,{id:'u6-let-'+k}));
+  MC(u,'٩','أدغم السوسي التاء في أحرف الدال العشرة إلا حرفاً يحل محله آخر. ما هما؟','تُستثنى التاء ويحل محلها الطاء',['تُستثنى الطاء ويحل محلها التاء','تُستثنى الثاء ويحل محلها الطاء','تُستثنى السين ويحل محلها الضاد'],'لأن التاء والتاء متماثلان. مثل {الملائكة طيبين}.',{lv:3});
+  MC(u,'٩','أين أدغم السوسي الشين في السين؟','{إلى ذي العرش سبيلاً} فقط',['{واشتعل الرأس شيباً} فقط','كل شين بعدها سين','{لبعض شأنهم} فقط'],'موضع واحد.');
+  MC(u,'٩','أين أدغم السوسي الضاد في الشين؟','{لبعض شأنهم} فقط',['{إلى ذي العرش سبيلاً} فقط','{من بعد ضراء} فقط','كل ضاد بعدها شين'],'موضع واحد.');
+  [['{وإذا النفوس زوجت}','السين في الزاي','٩'],['{واشتعل الرأس شيباً}','السين في الشين','٩'],['{وشهد شاهد}','الدال في الشين','٩'],['{فاتخذ سبيله}','الذال في السين','١٠'],['{حيث شئتما}','الثاء في الشين','٩'],['{وورث سليمان}','الثاء في السين','٩'],['{الملائكة طيبين}','التاء في الطاء','٩'],['{كمثل ريح}','اللام في الراء','١٠'],['{هن أطهر لكم}','الراء في اللام','١٠'],['{تأذن ربك}','النون في الراء','١٠'],['{عدد سنين}','الدال في السين','٩'],['{وخلق كل شيء}','القاف في الكاف','٩']].forEach(([w,c,p],i,a)=>{
+    MC(u,p,`أدغم السوسي في ${w}:`,c,pick([...new Set(a.map(x=>x[1]))].filter(x=>x!==c),3),`${w}: ${c}.`,{id:'u6-ex-'+i,lv:1});
+  });
+  MC(u,'١٠','ماذا يفعل السوسي بالميم المتحركة بعد متحرك إذا لقيت الباء، نحو {أعلم بكم}؟','يسكّنها ويخفيها مع الغنة',['يدغمها في الباء إدغاماً تاماً','يظهرها محركة بلا غنة','يقلبها باءً مشددة بلا غنة'],'فتكون إخفاءً شفوياً حيثما وردت.');
+  MC(u,'١٠','في أي سورة لا يكون إدغام {يعذب من يشاء} للسوسي من الإدغام الكبير؟','البقرة',['آل عمران','المائدة','العنكبوت'],'لأن الباء فيها مجزومة عنده، فتكون من الإدغام الصغير.');
+  MC(u,'١٠','ما حكم اللام في {وإذ قال ربك} للسوسي؟','الإدغام',['الإظهار','الوجهان','الإخفاء'],'هذه مستثناة من القاعدة، فتُدغم اللام في لفظ «قال».');
+  TF(u,'٧','في الإدغام الصغير يكون الحرف الأول ساكناً والثاني متحركاً.',true,'أما الكبير فالحرفان متحركان.');
+  TXT(u,'٧','اكتبي الكلمة التي أدغم السوسي فيها الكاف في الكاف في سورة المدثر',['سلككم','ما سلككم','ما سلككم في سقر'],'{ما سلككم في سقر}. والموضع الآخر {مناسككم} في البقرة.');
+  WHO(u,'٧','اكتبي اسم الراوي الذي اختص بالإدغام الكبير',['susi'],'السوسي عن أبي عمرو.');
+
+  /* ---------- ٧: هاء الكناية ---------- */
+  u='u7';
+  MC(u,'١٠','هاء الكناية هي:','الهاء الزائدة التي يُكنى بها عن المفرد المذكر الغائب',['الهاء الأصلية التي هي من بنية الكلمة','الهاء التي تلحق آخر الكلمة عند الوقف','الهاء التي تدل على جماعة الذكور الغائبين'],'وتُسمى هاء الضمير، وتجب التفرقة بينها وبين الهاء الأصلية.');
+  MC(u,'١٠','ما الاسم الآخر لهاء الكناية؟','هاء الضمير',['هاء السكت','هاء التأنيث','الهاء الأصلية'],'وتأتي مضمومة أو مكسورة.',{lv:1});
+  MC(u,'١٠','بماذا تتصل هاء الكناية؟','بالاسم والفعل والحرف',['بالاسم والفعل فقط','بالفعل والحرف فقط','بالاسم فقط'],'تتصل بالثلاثة.',{lv:1});
+  MC(u,'١٠','ما حركة هاء الكناية؟','الضم أو الكسر',['الفتح أو الضم','الفتح أو الكسر','السكون دائماً'],'تأتي مضمومة أو مكسورة.',{lv:1});
+  const hk=[
+    ['{له الملك وله الحمد}','قبلها متحرك وبعدها ساكن',0],['{فيه القرآن}','بين ساكنين',0],
+    ['{به} من قوله {لا تحرك به لسانك}','بين متحركين',1],['{اجتباه وهداه}','قبلها ساكن وبعدها متحرك',2]];
+  const hr=['عدم الصلة لكل القراء','الصلة لجميع القراء','الصلة لابن كثير وحده'];
+  MC(u,'١٠','ما حكم الهاء في {له الملك}؟',hr[0],[hr[1],hr[2],'الصلة لابن كثير وحفص'],'قبلها متحرك وبعدها ساكن، فلا صلة لأحد.');
+  MC(u,'١٠','ما حكم الهاء في {فيه القرآن}؟',hr[0],[hr[1],hr[2],'الصلة لابن كثير وحفص'],'وقعت بين ساكنين، فلا صلة لأحد.');
+  MC(u,'١٠','ما حكم الهاء في {لا تحرك به لسانك}؟',hr[1],[hr[0],hr[2],'الصلة لابن كثير وحفص'],'وقعت بين متحركين، فتوصل بمقدار حركتين.');
+  MC(u,'١٠','ما حكم الهاء في {اجتباه وهداه}؟',hr[2],[hr[0],hr[1],'الصلة لابن كثير وحفص'],'قبلها ساكن وبعدها متحرك.');
+  MC(u,'١٠','ما حكم الهاء في {فيه مهاناً}؟','الصلة لابن كثير وحفص',[hr[0],hr[1],hr[2]],'«وفيه مهاناً معه حفص أخو ولا».');
+  hk.forEach(([w,c],i)=>MC(u,'١٠',`ما حالة هاء الكناية في ${w}؟`,c,hk.filter((_,j)=>j!==i).map(x=>x[1]),`${c}، وحكمها: ${hr[hk[i][2]]}.`,{id:'u7-st-'+i}));
+  MC(u,'١٠','إذا وقعت الهاء بين متحركين وكان بعدها همزة قطع، فمقدار الصلة:','كل قارئ على مذهبه في المد المنفصل',['حركتان لجميع القراء','ست حركات لجميع القراء','كل قارئ على مذهبه في المد المتصل'],'وإذا لم يكن بعدها همزة قطع فالصلة حركتان.',{lv:3});
+  MC(u,'١٠','من المقصود بالموافق لابن كثير في هذا الشطر؟','حفص',['شعبة','ورش','هشام'],'حفص يصل الهاء في {فيه مهاناً} فقط.',{verse:'وَفِيهِ مُهَانًا مَعْهُ حَفْصٌ أَخُو وِلَا',lv:1});
+  TF(u,'١٠','حفص يصل كل هاء كناية قبلها ساكن وبعدها متحرك مثل ابن كثير.',false,'يوافقه في {فيه مهاناً} فقط.');
+  WHO(u,'١٠','اكتبي من يصل هاء الكناية إذا سبقها ساكن وبعدها متحرك حيثما وردت',['ibnkathir'],'ابن كثير وحده، ويشاركه حفص في {فيه مهاناً}.');
+  WHO(u,'١٠','اكتبي من يصل الهاء في {فيه مهاناً}',['ibnkathir','hafs'],'ابن كثير وحفص.');
+
+  /* ---------- ٨: المد والقصر ---------- */
+  u='u8';
+  MC(u,'١٠','المد لغةً:','الزيادة',['الإدخال','الإبدال','النقل'],'واصطلاحاً: إطالة الصوت بحرف المد عند ملاقاته همزاً أو سكوناً.',{lv:1});
+  MC(u,'١٠','المد اصطلاحاً:','إطالة الصوت بحرف المد عند ملاقاته همزاً أو سكوناً',['إطالة الصوت بكل حرف ساكن عند الوقف عليه','إبدال الهمزة حرف مد من جنس حركة ما قبلها','إدخال ألف بين الهمزتين بمقدار حركتين'],'ولغةً: الزيادة.');
+  TXT(u,'١٠','اكتبي الكلمة التي تجمع حروف المد',['نوحيها'],'حروف المد مجموعة في {نوحيها}.');
+  MC(u,'١١','المد الطبيعي:','لا يتوقف على سبب من همز أو سكون',['يتوقف على همز بعد حرف المد','يتوقف على سكون بعد حرف المد','يتوقف على همز قبل حرف المد'],'ويُمد بمقدار حركتين.');
+  MC(u,'١١','لماذا سُمي المد الطبيعي بذلك؟','لأن صاحب الطبيعة السليمة لا يزيد فيه ولا ينقص',['لأن أحداً من القراء لا يقصره','لأن أصل الكلمة فيه همزتان','لأنه يُمد ست حركات لكل القراء'],'ومقداره حركتان.');
+  MC(u,'١١','المد المنفصل هو:','حرف المد آخر كلمة، والهمز أول الكلمة التالية',['حرف المد والهمز في كلمة واحدة','الهمز قبل حرف المد في كلمة واحدة','حرف المد وبعده سكون أصلي'],'وحكمه: الجواز.');
+  MC(u,'١١','المد المتصل هو:','حرف المد والهمز بعده في كلمة واحدة',['حرف المد آخر كلمة، والهمز أول التالية','الهمز قبل حرف المد في كلمة واحدة','حرف المد وبعده سكون عارض'],'وحكمه: الوجوب.');
+  MC(u,'١١','ما حكم المد المنفصل؟','الجواز',['الوجوب','اللزوم','المنع'],'حكمه جواز المد.',{lv:1});
+  MC(u,'١١','ما حكم المد المتصل؟','الوجوب',['الجواز','اللزوم','المنع'],'سُمي واجباً لأن أحداً من القراء لا يقصره.',{lv:1});
+  MC(u,'١١','لماذا سُمي المد المتصل واجباً؟','لأن أحداً من القراء لا يقصره',['لأن كل القراء يمدونه ست حركات','لأن الهمز فيه قبل حرف المد','لأن سكونه ثابت وصلاً ووقفاً'],'حكمه الوجوب.');
+  const mf=[['قالون ودوري أبي عمرو','القصر والتوسط'],['السوسي وابن كثير','القصر قولاً واحداً'],['ورش وحمزة','الإشباع ست حركات'],['ابن عامر وعاصم والكسائي','التوسط ٤ أو ٥ حركات']];
+  mf.forEach(([w,c],i)=>{
+    MC(u,'١١',`ما مذهب ${w} في المد المنفصل؟`,c,mf.filter((_,j)=>j!==i).map(x=>x[1]),`${w}: ${c}.`,{id:'u8-mf-'+i});
+    MC(u,'١١',`من مذهبه في المد المنفصل: ${c}؟`,w,mf.filter((_,j)=>j!==i).map(x=>x[0]),`${w}: ${c}.`,{id:'u8-mfw-'+i});
+  });
+  MC(u,'١١','ما مذهب ورش وحمزة في المد المتصل؟','الإشباع ست حركات',['التوسط ٤ أو ٥ حركات','القصر والتوسط','القصر قولاً واحداً'],'وباقي القراء لهم التوسط ٤ أو ٥ حركات.');
+  MC(u,'١١','ما مذهب ابن كثير في المد المتصل؟','التوسط ٤ أو ٥ حركات',['القصر قولاً واحداً','القصر والتوسط','الإشباع ست حركات'],'القصر له في المنفصل، أما المتصل فلا يقصره أحد.',{lv:3});
+  MC(u,'١١','لماذا سُمي مد البدل بهذا الاسم؟','لأن الهمزة الثانية أُبدلت من جنس حركة الأولى',['لأن حرف المد أُبدل همزة عند الوقف','لأن ورشاً يبدل المد المتصل منفصلاً','لأن الهمزة الأولى أُبدلت من جنس الثانية'],'أصل الكلمة بهمزتين: الأولى متحركة والثانية ساكنة.');
+  MC(u,'١١','ما مذهب ورش في مد البدل؟','القصر والتوسط والإشباع',['الإشباع فقط','التوسط والإشباع فقط','القصر فقط'],'فله ثلاثة أوجه.');
+  MC(u,'١١','ما مذهب القراء غير ورش في مد البدل؟','القصر حركتين',['التوسط أربع حركات','الإشباع ست حركات','القصر والتوسط'],'القصر بمقدار حركتين.',{lv:1});
+  MC(u,'١١','ما مقدار البدل لورش في {يؤاخذكم} و{إسرائيل}؟','القصر فقط',['الإشباع فقط','التوسط والإشباع','القصر والتوسط والإشباع'],'كلمتان مستثنيتان من التوسط والمد.');
+  MC(u,'١١','لماذا استُثني {قرءان} و{مسئولاً} من التوسط والإشباع لورش؟','لأن قبل الهمز ساكناً صحيحاً في كلمة واحدة',['لأن الألف بعد الهمز عوض عن التنوين وقفاً','لأن حرف المد وقع بعد همزة الوصل','لأن الهمزة فيهما مبدلة من واو'],'وهو أول الأصول الثلاثة المستثناة.');
+  MC(u,'١١','لماذا استُثني نحو {دعاءً} و{نداءً} وقفاً من بدل ورش؟','لأن الألف بعد الهمز عوض عن التنوين',['لأن قبل الهمز ساكناً صحيحاً','لأن حرف المد وقع بعد همزة الوصل','لأن الهمزة متطرفة ساكنة وصلاً'],'وهو ثاني الأصول المستثناة.');
+  MC(u,'١١','لماذا استُثني نحو {ائت بقرآن} عند الابتداء من بدل ورش؟','لأن حرف المد جاء بعد همزة الوصل',['لأن قبل الهمز ساكناً صحيحاً','لأن الألف بعد الهمز عوض عن التنوين','لأن بعد حرف المد سكوناً أصلياً'],'ومثله {ائذن لي} و{اؤتمن أمانته} عند الابتداء.');
+  MULTI(u,'١١','اختاري ما استُثني من التوسط والإشباع في بدل ورش',['{قرءان}','{يؤاخذكم}','{إسرائيل}','{مسئولاً}'],['{ءامنوا}','{أوتوا}','{إيماناً}'],'الباقي على أصله: ثلاثة أوجه.');
+  MC(u,'١٢','المد اللازم سببه:','سكون أصلي يوجد في الوصل والوقف',['سكون عارض لأجل الوقف','همز بعد حرف المد في كلمة','همز قبل حرف المد في كلمة'],'ومقداره ست حركات.');
+  MC(u,'١٢','ما مقدار المد اللازم الكلمي؟','ست حركات',['أربع حركات','حركتان','أربع أو خمس حركات'],'حكمه لزوم المد ست حركات.',{lv:1});
+  MC(u,'١٢','المد اللازم الكلمي المثقل هو:','ما كان بعد حرف المد فيه شدة',['ما كان بعد حرف المد فيه ساكن بلا شدة','ما كان سكونه عارضاً للوقف','ما كان في الحروف المفردة أوائل السور'],'والمخفف: ما جاء بعده ساكن فقط.');
+  MC(u,'١٢','ما شرط المد اللازم الحرفي؟','أن يكون هجاء الحرف على ثلاثة أحرف وسطها حرف مد',['أن يكون هجاء الحرف على حرفين ثانيهما حرف مد','أن يأتي بعد الحرف همزة قطع في أول الكلمة','أن يكون الحرف في وسط السورة لا في أولها'],'وهي الحروف المجموعة في «نقص عسلكم».');
+  MC(u,'١٢','حروف «نقص عسلكم» في أوائل السور تُمد:','ست حركات',['حركتين','أربع حركات','لا تُمد أبداً'],'وفي العين وجهان: التوسط والإشباع.',{lv:1});
+  MC(u,'١٢','حروف «حي طهر» في أوائل السور تُمد:','حركتين',['ست حركات','أربع حركات','لا تُمد أبداً'],'لأن هجاءها من حرفين.',{lv:1});
+  MC(u,'١٢','ما الوجهان في حرف العين في أوائل السور؟','التوسط والإشباع، والإشباع مقدم',['التوسط والإشباع، والتوسط مقدم','القصر والتوسط، والتوسط مقدم','القصر والإشباع، والإشباع مقدم'],'التوسط لكون العين فيها حرف لين.');
+  MC(u,'١٢','حرف الألف في فواتح السور:','لا يُمد أبداً',['يُمد حركتين','يُمد ست حركات','فيه التوسط والإشباع'],'لأنه لا يتوسطه حرف مد.',{lv:1});
+  MC(u,'١٢','ما أوجه المد العارض للسكون؟','القصر والتوسط والإشباع',['القصر والتوسط فقط','الإشباع فقط','التوسط والإشباع فقط'],'ثلاثة أوجه.',{lv:1});
+  TXT(u,'١٢','اكتبي العبارة التي تجمع حروف الفواتح التي تُمد ست حركات',['نقص عسلكم'],'«نقص عسلكم».');
+  TXT(u,'١٢','اكتبي العبارة التي تجمع حروف الفواتح التي تُمد حركتين',['حي طهر'],'«حي طهر».');
+  MC(u,'١٢','مد اللين المهموز هو:','ياء أو واو ساكنة قبلها مفتوح وبعدها همزة',['ياء أو واو ساكنة قبلها مفتوح وبعدها ساكن','ياء أو واو متحركة قبلها ساكن وبعدها همزة','ألف ساكنة قبلها مفتوح وبعدها همزة'],'نحو {السَّوء}.');
+  MC(u,'١٢','ما وجها ورش في مد اللين المهموز؟','التوسط والإشباع وصلاً ووقفاً',['القصر والتوسط وصلاً ووقفاً','التوسط وصلاً، والإشباع وقفاً','القصر والإشباع وصلاً ووقفاً'],'والخلاف فيه لورش فقط.');
+  MC(u,'١٢','ما حكم الواو في {الموءودة} و{موئلاً} لورش؟','القصر',['التوسط','الإشباع','التوسط والإشباع'],'مستثناتان من مد اللين المهموز.');
+  MC(u,'١٢','عند غير ورش، إذا وُقف على لين همزته متطرفة نحو {السَّوء}:','يُمد ٢ أو ٤ أو ٦',['يُمد أقل من حركتين','يُمد ٦ فقط','يُمد ٤ أو ٥'],'يلحق بالعارض للسكون.',{lv:3});
+  MC(u,'١٢','عند غير ورش، إذا كانت همزة اللين متوسطة نحو {كهيئة}، فالمد وقفاً:','أقل من حركتين',['٢ أو ٤ أو ٦','٦ فقط','٤ أو ٥'],'أما المتطرفة فتلحق بالعارض للسكون.',{lv:3});
+  TF(u,'١٢','وقع الخلاف بين القراء في مد اللين غير المهموز.',false,'لا خلاف فيه، وورش وحده فرّق بين المهموز وغيره.');
+  TF(u,'١١','ابن كثير يقصر المد المتصل كما يقصر المنفصل.',false,'المتصل لا يقصره أحد من القراء.');
+  WHO(u,'١١','اكتبي من يمدان المنفصل والمتصل ست حركات',['warsh','hamza'],'ورش وحمزة.');
+  WHO(u,'١١','اكتبي من لهما القصر في المنفصل قولاً واحداً',['susi','ibnkathir'],'السوسي وابن كثير.');
+  WHO(u,'١١','اكتبي من لهما القصر والتوسط في المنفصل',['qalun','duri_a'],'قالون ودوري أبي عمرو.');
+  WHO(u,'١١','اكتبي من له ثلاثة أوجه في مد البدل',['warsh'],'ورش: القصر والتوسط والإشباع.');
+
+  /* ---------- ٩: فرش البقرة (الجزء الأول) ---------- */
+  u='u9';
+  const P='١٣';
+  MC(u,P,'من قرأ {وما يَخْدَعون} بلا ألف؟','ابن عامر والكوفيون',['نافع وابن كثير وأبو عمرو','الكوفيون فقط','ابن عامر ونافع'],'«ذكا»: الذال للكوفيين وابن عامر.');
+  MC(u,P,'من قرأ {وما يُخادِعون} بالألف؟','نافع وابن كثير وأبو عمرو',['ابن عامر والكوفيون','نافع وابن عامر','حمزة والكسائي'],'وقرأ الباقون {يَخْدَعون}.');
+  MC(u,P,'أين وقع الخلاف في {يخدعون}؟','في الكلمة الثانية من الآية',['في الكلمة الأولى من الآية','في الكلمتين معاً','في أول سورة النساء'],'الثانية: {وما يخدعون إلا أنفسهم}.');
+  MC(u,P,'من قرأ {يَكْذِبون} بالتخفيف؟','الكوفيون',['أهل سما','ابن عامر وأهل سما','حمزة والكسائي فقط'],'«وخفف كوف يكذبون».');
+  MC(u,P,'من قرأ {يُكَذِّبون} بالتشديد؟','ابن عامر وأهل سما',['الكوفيون','ابن عامر والكوفيون','أهل سما فقط'],'وقرأ الكوفيون {يَكْذِبون} بالتخفيف.');
+  MC(u,P,'من قرأ {قيل} بإشمام كسر القاف؟','الكسائي وهشام',['الكسائي وابن ذكوان','حمزة والكسائي','نافع وهشام'],'«رجال لتكملا»: ر الكسائي، ل هشام.');
+  MC(u,P,'كيف يُنطق الإشمام في {قيل}؟','حركة مركبة من ثلث ضمة وثلثي كسرة',['حركة مركبة من ثلثي ضمة وثلث كسرة','كسرة خالصة مع ضم الشفتين بعدها','ضمة خالصة بلا كسرة'],'وقرأ الباقون بكسرة خالصة.');
+  MC(u,P,'من أسكن الهاء في {وهو، فهي، لهو} ونحوها؟','الكسائي وقالون وأبو عمرو',['الكسائي وورش وأبو عمرو','حمزة والكسائي وأبو عمرو','قالون والبزي وأبو عمرو'],'«راضياً بارداً حلا»: ر الكسائي، ب قالون، ح أبو عمرو.');
+  MC(u,P,'بعد أي حروف تُسكَّن هاء {هو} و{هي} عند الكسائي وقالون وأبي عمرو؟','الواو والفاء واللام',['الواو والباء واللام','الفاء والكاف والباء','الواو والفاء والكاف'],'«وها هو بعد الواو والفا ولامها».');
+  MC(u,P,'من المرموز لهم في هذا الشطر؟','الكسائي وقالون وأبو عمرو',['الكسائي والبزي وحمزة','ورش وقالون وأبو عمرو','الكسائي وقنبل وحفص'],'ر: الكسائي، ب: قالون، ح: أبو عمرو.',{verse:'وَهَا هِيَ أَسْكِنْ رَاضِيًا بَارِدًا حَلَا'});
+  MC(u,P,'من قرأ {فأزالهما}؟','حمزة',['الكسائي','ابن كثير','أبو عمرو'],'بالتخفيف وزيادة ألف قبل اللام.',{lv:1});
+  MC(u,P,'ما توجيه قراءة {فأزالهما}؟','من الزوال، أي: نحّاهما',['من الزلل، أي: أوقعهما في الزلل','من الإزلاف، أي: قرّبهما','من الزلزلة، أي: خوّفهما'],'أما {فأزلّهما} فمن الزلل.');
+  MC(u,P,'ما توجيه قراءة {فأزلّهما}؟','من الزلل، أي: أوقعهما في الزلل',['من الزوال، أي: نحّاهما','من الإزالة، أي: أخرجهما','من النزول، أي: أهبطهما'],'وهي قراءة الباقين غير حمزة.');
+  MC(u,P,'كيف قرأ ابن كثير {فتلقى آدم من ربه كلمات}؟','بنصب {آدمَ} ورفع {كلماتٌ}',['برفع {آدمُ} ونصب {كلماتٍ}','برفع {آدمُ} ورفع {كلماتٌ}','بنصب {آدمَ} ونصب {كلماتٍ}'],'«وللمكي عكس تحولا». وتوجيهها: آدم مفعول به.');
+  MC(u,P,'ما توجيه قراءة ابن كثير {فتلقى آدمَ من ربه كلماتٌ}؟','آدم مفعول به',['آدم فاعل','آدم منادى','آدم بدل'],'وعلى قراءة الباقين: آدم فاعل.');
+  MC(u,P,'من قرأ {ولا تُقبل منها شفاعة} بالتأنيث؟','ابن كثير وأبو عمرو',['ابن كثير ونافع','حمزة والكسائي','أبو عمرو وابن عامر'],'«دون حاجز»: د ابن كثير، ح أبو عمرو.');
+  MC(u,P,'أين وقع الخلاف في {يقبل منها}؟','في الموضع الأول: {شفاعة}',['في الموضع الثاني: {عدل}','في الموضعين معاً','في موضع آل عمران'],'«ويقبل الأولى أنثوا».');
+  MC(u,P,'من قرأ {وعدنا} بلا ألف بعد الواو؟','أبو عمرو',['ابن كثير','حمزة','نافع'],'وقرأ الباقون {واعدنا} بالألف.',{lv:1});
+  MC(u,P,'ما توجيه قراءة {واعدنا} بالألف؟','من المواعدة، أي من الطرفين',['من الوعد، أي من الله وحده','من الوعيد، أي التهديد','من العدد، أي حدّدنا له'],'وعد الله موسى الوحي، وموسى وعد الله المجيء. أما {وعدنا} فالوعد من الله وحده.');
+  TF(u,P,'قرأ حمزة {فأزلّهما} بالتشديد بلا ألف.',false,'قرأ حمزة {فأزالهما}، والتشديد للباقين.');
+  TF(u,P,'حكم إسكان الهاء في {وهو} و{وهي} مطرد في سائر القرآن لمن قرأ به.',true,'وهم الكسائي وقالون وأبو عمرو.');
+  WHO(u,P,'اكتبي من قرأ {وما يُخادِعون} بالألف',['nafi','ibnkathir','abuamr'],'نافع وابن كثير وأبو عمرو.');
+  WHO(u,P,'اكتبي من قرأ {يَكْذِبون} بالتخفيف',['asim','hamza','kisai'],'الكوفيون: عاصم وحمزة والكسائي.');
+  WHO(u,P,'اكتبي من قرأ {قيل} بالإشمام',['kisai','hisham'],'الكسائي وهشام.');
+  WHO(u,P,'اكتبي من أسكن الهاء في {وهو}',['kisai','qalun','abuamr'],'الكسائي وقالون وأبو عمرو.');
+  WHO(u,P,'اكتبي من قرأ {فأزالهما}',['hamza'],'حمزة.');
+  WHO(u,P,'اكتبي من قرأ {فتلقى آدمَ من ربه كلماتٌ}',['ibnkathir'],'ابن كثير.');
+  WHO(u,P,'اكتبي من قرأ {ولا تُقبل منها شفاعة} بالتاء',['ibnkathir','abuamr'],'ابن كثير وأبو عمرو.');
+  WHO(u,P,'اكتبي من قرأ {وعدنا} بلا ألف',['abuamr'],'أبو عمرو.');
+
+
+  /* ---------- ١٠: الهمزتان من كلمة ---------- */
+  u='u10';
+  MC(u,'١','الهمزتان من كلمة: الأولى منهما دائماً:','مفتوحة',['مضمومة','مكسورة','ساكنة'],'تكون الأولى مفتوحة، وغالباً ما تكون استفهامية، والثانية متحركة.',{lv:1});
+  MC(u,'١','على أي الهمزتين يكون العمل في باب الهمزتين من كلمة؟','الثانية دائماً، والأولى محققة',['الأولى دائماً، والثانية محققة','الأولى إن اتفقتا، والثانية إن اختلفتا','الهمزتين معاً بحسب القارئ'],'العمل دائماً على الثانية.');
+  MC(u,'١','من أهل التسهيل في الهمزتين من كلمة؟','أهل سما، وهشام في بعض المواضع',['الكوفيون، وهشام في بعض المواضع','أهل سما، وابن ذكوان في بعض المواضع','ابن عامر براوييه، وأهل سما'],'«سما وبذات الفتح خلف لتجملا».');
+  MC(u,'١','من يحققون الهمزتين من كلمة؟','الكوفيون وابن عامر، باستثناء هشام في بعض المواضع',['أهل سما، باستثناء ورش في بعض المواضع','الكوفيون وأهل سما، باستثناء قالون','نافع وابن عامر، باستثناء هشام'],'وأهل سما يغيّرون.');
+  MC(u,'١','من المرموز له باللام في «لِتَجْمُلَا»؟','هشام',['السوسي','ابن ذكوان','خلاد'],'له الخلف في الثانية من المفتوحتين فقط: التسهيل والتحقيق.',{verse:'سَمَا وَبِذَاتِ الْفَتْحِ خُلْفٌ لِتَجْمُلَا',lv:1});
+  const tsh=[['المفتوحة','الهمزة والألف'],['المكسورة','الهمزة والياء'],['المضمومة','الهمزة والواو']];
+  tsh.forEach(([a,b],i)=>MC(u,'١',`كيف تُسهَّل الهمزة ${a}؟`,`بين ${b}`,[...tsh.filter((_,j)=>j!==i).map(x=>`بين ${x[1]}`),'بإبدالها حرف مد خالصاً'],`${a} تُسهّل بين ${b}.`,{id:'u10-tsh-'+i,lv:1}));
+  MC(u,'١','في أي نوع ورد الخلاف عن هشام بين التسهيل والتحقيق؟','المفتوحتين فقط',['المفتوحة والمكسورة فقط','المفتوحة والمضمومة فقط','الأنواع الثلاثة كلها'],'«وبذات الفتح خلف لتجملا».');
+  MC(u,'١','ما وجها ورش في الثانية من المفتوحتين؟','التسهيل، أو الإبدال حرف مد',['التسهيل، أو التحقيق','الإبدال، أو الإسقاط','التسهيل مع الإدخال، أو بدونه'],'وأما المكسورة والمضمومة فيسهلها بلا خلاف.');
+  MC(u,'١','إذا أبدل ورش الثانية في {ءأنذرتهم}، فمقدار المد:','ست حركات، لأن بعدها ساكناً',['حركتان، لأن بعدها متحركاً','أربع حركات، لأن بعدها ساكناً','حركتان، لأن بعدها ساكناً'],'وإذا كان بعدها متحرك مُدّت حركتين، نحو {ءألد}.');
+  MC(u,'١','إذا أبدل ورش الثانية في {ءألد}، فمقدار المد:','حركتان، لأن بعدها متحركاً',['ست حركات، لأن بعدها متحركاً','ست حركات، لأن بعدها ساكناً','أربع حركات، لأن بعدها متحركاً'],'وإذا كان بعدها ساكن مُدّت ست حركات، نحو {ءأنذرتهم}.');
+  MC(u,'١','ما الوجهان لكل القراء في {ءالذكرين} و{ءالله}؟','إبدال همزة الوصل مع المد ست حركات، أو تسهيلها مع القصر',['إبدال همزة الوصل مع المد حركتين، أو تحقيقها مع الإدخال','تسهيل همزة الوصل مع المد ست حركات، أو إسقاطها','تسهيل همزة القطع مع الإدخال، أو إبدالها مع القصر'],'همزة وصل بين همزة الاستفهام ولام التعريف الساكنة.');
+  MC(u,'١','أي الوجهين مقدم في {ءالله} و{ءالآن}؟','الإبدال مع المد ست حركات',['التسهيل مع القصر','التسهيل مع الإدخال','الوجهان سواء'],'«فللكل ذا أولى».',{lv:1});
+  MC(u,'١','في كم موضع من القرآن وردت الكلمات الثلاث {ءالذكرين، ءالآن، ءالله}؟','ستة مواضع',['ثلاثة مواضع','أربعة مواضع','خمسة مواضع'],'الأنعام (١٤٣، ١٤٤)، ويونس (٥١، ٩١، ٥٩)، والنمل (٥٩).');
+  MC(u,'١','في أي سورة وردت {ءالذكرين}؟','الأنعام',['يونس','النمل','الأعراف'],'موضعان: ١٤٣ و١٤٤.',{lv:1});
+  MC(u,'١','في أي سورتين وردت {ءالله}؟','يونس والنمل',['الأنعام ويونس','يونس وهود','النمل والقصص'],'يونس ٥٩، والنمل ٥٩.');
+  MC(u,'١','من يختص بالوجهين في {ما جئتم به السحر} في يونس؟','أبو عمرو',['ابن كثير','نافع','هشام'],'له فيها وجها الإبدال والتسهيل.');
+  MC(u,'٢','متى يمتنع إدخال الألف بين الهمزتين؟','في {ءالآن} وأخواتها إذا سُهّلت، وفي ما اجتمع فيه ثلاث همزات',['في كل مفتوحتين، وفي كل مفتوحة بعدها مكسورة','في كل كلمة سهّلها أبو عمرو، وفي ما أبدله ورش','في الهمزتين من كلمتين، وفي ما حققه الكوفيون'],'«ولا مد بين الهمزتين هنا ولا بحيث ثلاث يتفقن».');
+  MC(u,'٢','لماذا يمتنع الإدخال في {ءآمنتم} و{ءآلهتنا}؟','لاجتماع ثلاث همزات',['لأن الثانية همزة وصل','لأن الثانية مكسورة','لأن بعدهما لام التعريف'],'ولا يجوز الإدخال في كل كلمة اجتمع فيها ثلاث همزات.');
+  const ty=[['{ءأسلمتم}','مفتوحتان'],['{أئنكم}','مفتوحة ومكسورة'],['{أؤنبئكم}','مفتوحة ومضمومة']];
+  ty.forEach(([w,c],i)=>MC(u,'٢',`ما نوع الهمزتين في ${w}؟`,c,[...ty.filter((_,j)=>j!==i).map(x=>x[1]),'مكسورة ومفتوحة'],`${w}: ${c}.`,{id:'u10-ty-'+i,lv:1}));
+  MC(u,'٢','الإدخال هو:','إدخال ألف مدية بمقدار حركتين بين الهمزتين',['إدخال حركة الهمزة الثانية في الساكن قبلها','إدغام الهمزة الأولى في الثانية مع الغنة','إبدال الهمزة الثانية ألفاً تُمد ست حركات'],'وعبّر عنه الناظم بالمد: «ومدك قبل الفتح والكسر».');
+  MC(u,'٢','من أهل الإدخال؟','قالون وأبو عمرو وهشام',['قالون وورش وأبو عمرو','ابن كثير وأبو عمرو وهشام','قالون وابن كثير وهشام'],'وبقية القراء لا إدخال لهم.');
+  MC(u,'٢','من المرموز لهم في هذا الشطر؟','أبو عمرو وقالون وهشام',['حمزة والبزي وهشام','أبو عمرو وورش والسوسي','حفص وقالون وخلاد'],'ح: أبو عمرو، ب: قالون، ل: هشام.',{verse:'وَمَدُّكَ قَبْلَ الْفَتْحِ وَالْكَسْرِ حُجَّةٌ … بِهَا لُذْ'});
+  MC(u,'٢','من يدخل ألفاً بين المفتوحة والمضمومة قولاً واحداً؟','قالون',['أبو عمرو','هشام','ورش'],'وأدخل هشام وأبو عمرو بخلف.');
+  MC(u,'٢','من يدخل بين المفتوحة والمكسورة بخلف عنه؟','هشام',['قالون','أبو عمرو','ورش'],'«وقبل الكسر خلف له ولا»، وبين المفتوحتين يدخل قولاً واحداً.');
+  MC(u,'٢','من لهما الإدخال بخلف بين المفتوحة والمضمومة؟','هشام وأبو عمرو',['قالون وأبو عمرو','هشام وقالون','ورش وابن كثير'],'«لبى حبيبه بخلفهما».');
+  /* جدول الهمزتين من كلمة */
+  const HT=[['المفتوحتين','{ءأنذرتهم}'],['المفتوحة والمكسورة','{أئنكم}'],['المفتوحة والمضمومة','{أؤنبئكم}']];
+  const O={a:'التسهيل مع الإدخال',b:'التسهيل بلا إدخال',c:'التسهيل أو الإبدال، بلا إدخال',d:'التسهيل مع الإدخال وعدمه',e:'التحقيق مع الإدخال وعدمه',f:'التسهيل والتحقيق، مع الإدخال',g:'التحقيق بلا إدخال'};
+  [['qalun','قالون','aaa'],['warsh','ورش','cbb'],['ibnkathir','ابن كثير','bbb'],['abuamr','أبي عمرو','aad'],['hisham','هشام','fee'],['kufi','الكوفيين','ggg']].forEach(([id,n,r])=>{
+    HT.forEach(([t,w],i)=>{const k=r[i];const near={a:'bde',b:'acg',c:'bag',d:'abe',e:'dga',f:'aeg',g:'bea'}[k];
+      MC(u,'٣',`ما مذهب ${n} في الهمزتين ${t}، نحو ${w}؟`,O[k],[...near].map(x=>O[x]),`${n} في ${t}: ${O[k]}.`,{id:`u10-tab-${id}-${i}`,lv:3})});
+  });
+  TF(u,'٢','ابن كثير له الإدخال بين الهمزتين المفتوحتين.',false,'ابن كثير له التسهيل بلا إدخال في الأنواع الثلاثة.');
+  TF(u,'١','يبدل ورش الثانية في {أئذا} حرف مد.',false,'الإبدال له في المفتوحتين فقط، أما المكسورة والمضمومة فيسهلها.');
+  WHO(u,'٢','اكتبي من يدخل ألفاً بين الهمزتين المفتوحتين',['qalun','abuamr','hisham'],'قالون وأبو عمرو وهشام.');
+  WHO(u,'٢','اكتبي من يدخل ألفاً بين المفتوحة والمضمومة قولاً واحداً',['qalun'],'قالون.');
+  WHO(u,'١','اكتبي من له الإبدال في الثانية من المفتوحتين',['warsh'],'ورش: التسهيل أو الإبدال.');
+  WHO(u,'١','اكتبي من له التسهيل والتحقيق في الثانية من المفتوحتين',['hisham'],'هشام.');
+
+  /* ---------- ١١: الهمزتان من كلمتين ---------- */
+  u='u11';
+  MC(u,'٣','متى تجري أحكام الهمزتين من كلمتين؟','في حال الوصل فقط',['في حال الوقف فقط','في الوصل والوقف','عند الابتداء بالثانية'],'لأن الأولى في آخر كلمة والثانية في أول التي بعدها.',{lv:1});
+  MC(u,'٣','من لهم عمل في باب الهمزتين من كلمتين؟','أهل سما',['الكوفيون','ابن عامر والكوفيون','أهل سما وهشام'],'وغيرهم، وهم ابن عامر والكوفيون، لهم التحقيق.',{lv:1});
+  MC(u,'٣','ما مذهب ابن عامر والكوفيين في الهمزتين من كلمتين؟','التحقيق في الهمزتين',['تسهيل الثانية','إسقاط الأولى','إبدال الثانية'],'والعمل في الباب لأهل سما.',{lv:1});
+  MC(u,'٣','متى يختلف أهل سما فيما بينهم في هذا الباب؟','إذا اتفقت حركتا الهمزتين',['إذا اختلفت حركتا الهمزتين','إذا كانت الأولى مضمومة فقط','إذا سبق الأولى حرف مد فقط'],'وإذا اختلفت الحركات فأهل سما يتفقون.');
+  const E=[['المفتوحتين','{جاء أمرنا}'],['المكسورتين','{هؤلاء إن}'],['المضمومتين','{أولياء أولئك}']];
+  const A={x:'إسقاط الهمزة الأولى',y:'تسهيل الهمزة الأولى',z:'تسهيل الهمزة الثانية أو إبدالها',w:'تحقيق الهمزتين'};
+  [['am','أبي عمرو','xxx'],['qb','قالون والبزي','xyy'],['wq','ورش وقنبل','zzz']].forEach(([id,n,r])=>E.forEach(([t,w],i)=>
+    MC(u,'٤',`ما مذهب ${n} في الهمزتين ${t} من كلمتين، نحو ${w}؟`,A[r[i]],'xyzw'.split('').filter(k=>k!==r[i]).map(k=>A[k]),`${n} في ${t}: ${A[r[i]]}.`,{id:`u11-tab-${id}-${i}`})));
+  MC(u,'٣','من المقصود بـ«فتى العلا»؟','أبو عمرو',['ابن كثير','نافع','قنبل'],'يسقط الأولى من المتفقتين في الأنواع الثلاثة.',{verse:'وَأَسْقَطَ الْأُولَى فِي اتِّفَاقِهِمَا مَعًا … إِذَا كَانَتَا مِنْ كِلْمَتَيْنِ فَتَى الْعَلَا',lv:1});
+  MC(u,'٣','فيم وافق قالون والبزي أبا عمرو؟','إسقاط الأولى من المفتوحتين',['إسقاط الأولى من المكسورتين','إسقاط الأولى من المضمومتين','تسهيل الأولى من المفتوحتين'],'«وقالون والبزي في الفتح وافقا». وفي غيره يسهلان الأولى.');
+  MC(u,'٣','كيف يسهّل قالون والبزي الأولى في {هؤلاء إن}؟','بين الهمزة والياء',['بين الهمزة والواو','بين الهمزة والألف','بإبدالها ياءً خالصة'],'«وفي غيره كاليا وكالواو سهلا».',{lv:1});
+  MC(u,'٣','كيف يسهّل قالون والبزي الأولى في {أولياء أولئك}؟','بين الهمزة والواو',['بين الهمزة والياء','بين الهمزة والألف','بإبدالها واواً خالصة'],'لأنها مضمومة.',{lv:1});
+  MC(u,'٣','ما وجها قالون والبزي في {بالسوء إلا}؟','إبدال الأولى واواً مع الإدغام، أو تسهيلها',['إسقاط الأولى، أو تحقيقها','إبدال الأولى ياءً بلا إدغام، أو إسقاطها','إبدال الثانية واواً مع الإدغام، أو تسهيلها'],'مع الإدغام تصير {بالسُّوِّ إلا}.');
+  MC(u,'٣','كيف تصير {بالسوء إلا} لقالون والبزي على وجه الإبدال؟','{بالسُّوِّ إلا}',['{بالسُّوِي إلا}','{بالسُّو لّا}','{بالسِّيِّ إلا}'],'تُبدل الهمزة واواً وتُدغم فيها الواو التي قبلها.');
+  MC(u,'٣','على أي همزة يعمل ورش وقنبل في المتفقتين من كلمتين؟','الثانية',['الأولى','الهمزتين معاً','الأولى في المفتوحتين فقط'],'وقالون والبزي وأبو عمرو عملهم على الأولى.',{lv:1});
+  MC(u,'٣','على وجه الإبدال لورش وقنبل، تُبدل الثانية في {هؤلاء إن}:','ياءً',['واواً','ألفاً','تُحذف'],'تُبدل حرف مد من جنس حركة ما قبلها.');
+  MC(u,'٣','على وجه الإبدال لورش وقنبل، تُبدل الثانية في {أولياء أولئك}:','واواً',['ياءً','ألفاً','تُحذف'],'تُبدل حرف مد من جنس حركة ما قبلها.');
+  MC(u,'٤','على وجه الإبدال، كم يمد ورش في {جاء أمرنا}؟','ست حركات، لأن بعد المبدلة ساكناً',['حركتين، لأن بعد المبدلة متحركاً','أربع حركات، لأن بعد المبدلة ساكناً','حركتين، لأن بعد المبدلة ساكناً'],'ومثلها {هؤلاء إن كنتم}.');
+  MC(u,'٤','على وجه الإبدال، كم يُمد في {جاء أحدكم الموت}؟','حركتين، لأن بعد المبدلة متحركاً',['ست حركات، لأن بعد المبدلة ساكناً','ست حركات، لأن بعد المبدلة متحركاً','أربع حركات، لأن بعد المبدلة متحركاً'],'إذا كان بعدها متحرك مُدّت حركتين فقط.');
+  MC(u,'٤','ما الوجه الثالث الذي زاده ورش في {هؤلاء إن} و{على البغاء إن}؟','إبدال الثانية ياءً مكسورة غير مدية',['إبدال الثانية ياءً مدية ست حركات','إسقاط الهمزة الأولى مع القصر','تسهيل الأولى بين الهمزة والياء'],'زيادة على التسهيل والإبدال حرف مد.');
+  MULTI(u,'٤','في أي موضعين زاد ورش وجهاً ثالثاً (الإبدال ياءً مكسورة)؟',['{هؤلاء إن}','{على البغاء إن}'],['{بالسوء إلا}','{جاء أمرنا}','{أولياء أولئك}'],'«وفي هؤلا إن والبغا إن لورشهم بياء خفيف الكسر».');
+  MC(u,'٤','إذا كانت الهمزة الأولى مغيرة وقبلها حرف مد، ففي حرف المد:','القصر والتوسط',['القصر فقط','التوسط والإشباع','الإشباع فقط'],'«وإن حرف مد قبل همز مغيّر يجز قصره والمد ما زال أعدلا».');
+  MC(u,'٤','إذا كانت الهمزة الأولى مسهلة وقبلها حرف مد، فالمقدم:','التوسط، لوجود أثر الهمزة',['القصر، لعدم وجود أثر الهمزة','الإشباع، لوجود أثر الهمزة','القصر، لوجود أثر الهمزة'],'وإذا كانت مسقطة فالقصر هو المقدم.');
+  MC(u,'٤','إذا كانت الهمزة الأولى مسقطة وقبلها حرف مد، فالمقدم:','القصر، لعدم وجود أثر الهمزة',['التوسط، لوجود أثر الهمزة','الإشباع، لعدم وجود أثر الهمزة','التوسط، لعدم وجود أثر الهمزة'],'وإذا كانت مسهلة فالتوسط هو المقدم.');
+  MC(u,'٤','ما الفرق بين التسهيل والإبدال؟','التسهيل نطق بين الهمزة وحرف المد، والإبدال حرف خالص لا همز فيه',['التسهيل حرف خالص لا همز فيه، والإبدال نطق بين الهمزة وحرف المد','التسهيل حذف للهمزة، والإبدال نقل لحركتها إلى ما قبلها','التسهيل للهمزة الأولى، والإبدال للهمزة الثانية في كل باب'],'الإبدال تزول معه شائبة الهمزة كلياً.');
+  MC(u,'٥','إذا اختلفت حركتا الهمزتين من كلمتين، فالعمل على:','الهمزة الثانية دائماً',['الهمزة الأولى دائماً','الأولى إن كانت مفتوحة','الهمزتين معاً'],'ويتفق أهل سما في الحكم.',{lv:1});
+  MC(u,'٥','كم نوعاً للهمزتين المختلفتين في الحركة من كلمتين؟','خمسة',['ثلاثة','أربعة','ستة'],'مفتوحة مع مكسورة، ومع مضمومة، ومضمومة مع مفتوحة، ومع مكسورة، ومكسورة مع مفتوحة.',{lv:1});
+  const dif=[['{تفيء إلى}','مفتوحة ثم مكسورة','تسهيل الثانية بين الهمزة والياء'],['{جاء أمة}','مفتوحة ثم مضمومة','تسهيل الثانية بين الهمزة والواو'],['{السفهاء ألا}','مضمومة ثم مفتوحة','إبدال الثانية واواً'],['{من السماء أو ائتنا}','مكسورة ثم مفتوحة','إبدال الثانية ياءً'],['{يشاء إلى}','مضمومة ثم مكسورة','وجهان: تسهيل الثانية كالياء، أو إبدالها واواً']];
+  dif.forEach(([w,t,c],i)=>{
+    MC(u,'٥',`ما حكم أهل سما في ${w}؟`,c,pick(dif.filter((_,j)=>j!==i).map(x=>x[2]),3),`الهمزتان: ${t}، والحكم: ${c}.`,{id:'u11-dif-'+i});
+    MC(u,'٥',`ما نوع الهمزتين في ${w}؟`,t,pick(dif.filter((_,j)=>j!==i).map(x=>x[1]),3),`${w}: ${t}.`,{id:'u11-dty-'+i,lv:1});
+  });
+  MC(u,'٥','«فتح الأولى سهِّل، وفتح الأخرى أبدِل» قاعدة لـ:','الهمزتين المختلفتين في الحركة من كلمتين',['الهمزتين المتفقتين في الحركة من كلمتين','الهمزتين من كلمة واحدة','الهمز المفرد عند ورش'],'فتح الأولى: تسهيل. فتح الثانية: إبدال. غير الفتح فيهما: الوجهان.');
+  TF(u,'٥','إذا كانت الأولى مضمومة والثانية مفتوحة، أبدل أهل سما الثانية واواً.',true,'نحو {السفهاء ألا}.');
+  TF(u,'٣','أسقط قالون والبزي الأولى من المكسورتين.',false,'أسقطا الأولى من المفتوحتين فقط، وفي المكسورتين يسهلانها.');
+  WHO(u,'٣','اكتبي من يسقط الهمزة الأولى من المتفقتين في الأنواع الثلاثة',['abuamr'],'أبو عمرو.');
+  WHO(u,'٣','اكتبي من وافق أبا عمرو على إسقاط الأولى من المفتوحتين فقط',['qalun','bazzi'],'قالون والبزي.');
+  WHO(u,'٣','اكتبي من لهما تسهيل الثانية أو إبدالها في المتفقتين من كلمتين',['warsh','qunbul'],'ورش وقنبل.');
+  WHO(u,'٣','اكتبي من لهم عمل في باب الهمزتين من كلمتين',['nafi','ibnkathir','abuamr'],'أهل سما: نافع وابن كثير وأبو عمرو.');
+
+  /* ---------- ١٢: الهمز المفرد ---------- */
+  u='u12';
+  MC(u,'٥','الهمز المفرد هو:','الهمز الذي لم يقترن بهمز مثله',['الهمز الذي يقع في أول الكلمة فقط','الهمز الذي بعده حرف مد','الهمز الساكن بعد همزة متحركة'],'بخلاف الهمزتين من كلمة ومن كلمتين.',{lv:1});
+  MC(u,'٥','ما شرط إبدال ورش للهمزة الساكنة؟','أن تقع فاءً للكلمة',['أن تقع عيناً للكلمة','أن تقع لاماً للكلمة','أن يسبقها ساكن'],'«إذا سكنت فاءً من الفعل همزة».');
+  const ib=[['{تألمون}','ألفاً','فتح'],['{المؤمنون}','واواً','ضم'],['{الذي اؤتمن} وصلاً','ياءً','كسر']];
+  ib.forEach(([w,c,h],i)=>MC(u,'٥',`يبدل ورش الهمزة في ${w}:`,c,[...ib.filter((_,j)=>j!==i).map(x=>x[1]),'لا يبدلها'],`قبلها ${h}، فتُبدل ${c}. الإبدال من جنس حركة ما قبلها.`,{id:'u12-ib-'+i,lv:1}));
+  MC(u,'٦','ما المقصود بـ«جملة الإيواء» التي يحققها ورش؟','الكلمات المشتقة من لفظ الإيواء',['الكلمات التي همزتها مفتوحة بعد ضم','الكلمات التي وقعت همزتها عين الكلمة','الكلمات التي همزتها آخر الكلمة'],'وهي سبع كلمات، مثل {مأواهم} و{تؤوي} و{المأوى}.');
+  MC(u,'٦','كم عدد كلمات جملة الإيواء؟','سبع',['خمس','ست','ثلاث'],'{مأواهم، مأواكم، فأووا، تؤوي، تؤويه، مأواه، المأوى}.',{lv:1});
+  MULTI(u,'٦','اختاري الكلمات التي يحقق ورش همزتها',['{المأوى}','{تؤويه}','{فؤادك}','{بسؤال}'],['{يؤمنون}','{مؤجلاً}','{يؤيد}'],'الإيواء مستثنى، و{فؤادك} و{بسؤال} همزتهما عين الكلمة.');
+  MC(u,'٦','كيف يقرأ ورش {مؤجلاً} و{يؤيد}؟','بإبدال الهمزة واواً',['بتسهيل الهمزة بين بين','بإبدال الهمزة ألفاً','بتحقيق الهمزة'],'مفتوحة بعد ضم، ووقعت فاء الكلمة.');
+  MC(u,'٦','لماذا لا يبدل ورش الهمزة في {فؤادك}؟','لأنها عين الكلمة',['لأنها لام الكلمة','لأنها مضمومة بعد فتح','لأنها من جملة الإيواء'],'يُشترط أن تكون فاء الكلمة.');
+  MC(u,'٦','لماذا لا يبدل ورش الهمزة في {تؤزهم}؟','لأنها مضمومة بعد فتح',['لأنها عين الكلمة','لأنها مفتوحة بعد ضم','لأنها من جملة الإيواء'],'الإبدال في المفتوحة بعد ضم.');
+  MC(u,'٦','ما مذهب السوسي في الهمزة الساكنة؟','يبدلها سواء كانت فاءً أو عيناً أو لاماً',['يبدلها إذا كانت فاءً للكلمة فقط','يسهلها بين بين حيث وقعت','يبدلها في جملة الإيواء فقط'],'مثل {البأس} و{جئت}.');
+  MC(u,'٦','ما الفرق بين ورش والسوسي في إبدال الهمزة الساكنة؟','ورش يبدل فاء الكلمة فقط، والسوسي يبدل كل ساكنة',['السوسي يبدل فاء الكلمة فقط، وورش يبدل كل ساكنة','ورش يبدل في الوصل فقط، والسوسي في الوقف فقط','لا فرق بينهما إلا في جملة الإيواء'],'«ويُبدل للسوسي كل مسكّن».');
+  MC(u,'٦','من يبدل الهمزة في {البأس}؟','السوسي وحده',['ورش وحده','ورش والسوسي','لا يبدلها أحد'],'الهمزة عين الكلمة، فلا يبدلها ورش.',{lv:3});
+  MC(u,'٦','قاعدة مد البدل لكل القراء: إذا اجتمعت همزتان في كلمة والثانية ساكنة:','تُبدل الثانية حرف مد من جنس حركة ما قبلها وجوباً',['تُسهّل الثانية بين بين جوازاً','تُنقل حركة الأولى إلى ما قبلها وجوباً','تُحقق الهمزتان معاً وجوباً'],'«وإبدال أخرى الهمزتين لكلهم إذا سكنت عزم كآدم».');
+  TF(u,'٦','يبدل ورش الهمزة في {المأوى}.',false,'{المأوى} من جملة الإيواء، فيحققها.');
+  TF(u,'٦','الهمزة في {جئت} يبدلها السوسي.',true,'يبدل كل همزة ساكنة.');
+  WHO(u,'٦','اكتبي من يبدل كل همزة ساكنة، فاءً كانت أو عيناً أو لاماً',['susi'],'السوسي.');
+  WHO(u,'٥','اكتبي من يبدل الهمزة الساكنة إذا وقعت فاءً للكلمة فقط',['warsh'],'ورش.');
+
+  /* ---------- ١٣: النقل والسكت ---------- */
+  u='u13';
+  MC(u,'٦','من ينقل حركة الهمزة إلى الساكن قبلها؟','ورش',['قالون','حمزة وصلاً','السوسي'],'«وحرّك لورش كل ساكن آخر صحيح».',{lv:1});
+  MULTI(u,'٦','اختاري شروط النقل لورش',['أن يكون الحرف المنقول إليه ساكناً','أن يكون الساكن آخر الكلمة والهمزة أول التالية','أن يكون الساكن صحيحاً لا حرف مد'],['أن يكون الساكن ميم جمع','أن تكون الهمزة مفتوحة','أن يكونا في كلمة واحدة'],'ثلاثة شروط، وإذا فُقد شرط امتنع النقل.');
+  MC(u,'٦','لماذا يمتنع النقل لورش في {القرآن}؟','لأن الساكن والهمزة في كلمة واحدة',['لأن الساكن حرف مد','لأن الساكن ميم جمع','لأن الهمزة مكسورة'],'يُشترط أن يكون الساكن آخر الكلمة والهمزة أول التالية.');
+  MC(u,'٦','لماذا يمتنع النقل لورش في {قالوا ءامنا}؟','لأن الساكن حرف مد',['لأن الساكن والهمزة في كلمة واحدة','لأن الساكن ميم جمع','لأن الهمزة ليست أول الكلمة'],'يُشترط أن يكون الساكن صحيحاً.');
+  MC(u,'٦','لماذا لا ينقل ورش في {حرمت عليكم أمهاتكم}؟','لأنها ميم جمع، وهو يضمها ويصلها',['لأن الميم حرف مد','لأن الهمزة مضمومة','لأن الميم أصلية في الكلمة'],'ولا أحد من القراء ينقل إلى ميم الجمع.');
+  MC(u,'٦','لماذا ينقل ورش في {وليحكم أهل الإنجيل}؟','لأن الميم ميم فعل مجزوم بالسكون',['لأن الميم ميم جمع','لأن الهمزة مفتوحة','لأن الموضع مستثنى بلا علة'],'ليست ميم جمع، فاستوفت الشروط.');
+  MC(u,'٦','لماذا ينقل ورش في {الأرض} مع أنها تُكتب كلمة واحدة؟','لأن «ال» كلمة و«أرض» كلمة',['لأن اللام حرف مد','لأن الهمزة مفتوحة','لأنه ينقل داخل الكلمة الواحدة مطلقاً'],'فالساكن آخر كلمة والهمزة أول التي بعدها.');
+  MULTI(u,'٦','في أي هذه ينقل ورش؟',['{قد أفلح}','{من إستبرق}','{الأرض}','{كفواً أحد}'],['{القرآن}','{قالوا ءامنا}','{عليكم أمهاتكم}'],'الثلاث الأخيرة فُقد فيها شرط أو كانت ميم جمع.');
+  MC(u,'٧','ما وجها حمزة وقفاً على ما ينقل إليه ورش؟','النقل وعدمه',['السكت والإدغام','التسهيل والإبدال','الإسقاط والتحقيق'],'«وعن حمزة في الوقف خلف».');
+  MC(u,'٧','أين ينقل قالون؟','{ءالآن} في يونس فقط',['{الأرض} حيث وقعت','{ءالله} في النمل فقط','كل موضع ينقل فيه ورش'],'وافق ورشاً فيها، فخالف أصله.');
+  MC(u,'٧','من المقصود بالسكت وصلاً في قوله «روى ... في الوصل سكتاً مقللا»؟','خلف',['خلاد','شعبة','حفص'],'«روى خلف في الوصل سكتاً مقللا».',{lv:1});
+  const SK=['الساكن المفصول','«ال» التعريف','{شيء} و{شيئاً}'];
+  const sopt=['السكت قولاً واحداً','السكت بخلاف','عدم السكت قولاً واحداً'];
+  [['khalaf','خلف',[1,0,0]],['khallad','خلاد',[2,1,1]]].forEach(([id,n,r])=>SK.forEach((t,i)=>
+    MC(u,'٧',`بالجمع بين المذهبين، ما مذهب ${n} وصلاً في ${t}؟`,sopt[r[i]],[...sopt.filter((_,j)=>j!==r[i]),'النقل قولاً واحداً'],`${n} في ${t}: ${sopt[r[i]]}.`,{id:`u13-jam-${id}-${i}`})));
+  MC(u,'٧','على مذهب أبي الفتح فارس، من يسكت وصلاً؟','خلف في الثلاثة، ولا سكت لخلاد',['خلاد في الثلاثة، ولا سكت لخلف','خلف وخلاد في «ال» و{شيء} فقط','خلف وخلاد في الثلاثة جميعاً'],'الثلاثة: الساكن المفصول، و«ال»، و{شيء} و{شيئاً}.');
+  MC(u,'٧','على مذهب طاهر بن غلبون، أين يسكت خلف وخلاد وصلاً؟','في «ال» التعريف و{شيء} و{شيئاً} فقط',['في الساكن المفصول فقط','في الثلاثة جميعاً','لا سكت لهما في شيء منها'],'ولا سكت لهما في الساكن المفصول على هذا المذهب.');
+  const WK=[['khalaf','خلف',['النقل والسكت والتحقيق','النقل والسكت','النقل والإبدال مع الإدغام']],['khallad','خلاد',['النقل والتحقيق','النقل والسكت','النقل والإبدال مع الإدغام']]];
+  const wa=['النقل والسكت والتحقيق','النقل والسكت','النقل والتحقيق','النقل والإبدال مع الإدغام'];
+  WK.forEach(([id,n,r])=>SK.forEach((t,i)=>MC(u,'٧',`ما أوجه ${n} عند الوقف على ${t}؟`,r[i],wa.filter(x=>x!==r[i]),`${n} وقفاً على ${t}: ${r[i]}.`,{id:`u13-wq-${id}-${i}`,lv:3})));
+  MC(u,'٧','كيف يقف حمزة على {شيء} بوجه الإبدال مع الإدغام؟','{شيّ}',['{شَي}','{شِيء}','{شو}'],'تُبدل الهمزة ياءً وتُدغم فيها الياء التي قبلها. أما النقل فيكون {شَي}.');
+  MC(u,'٧','كيف يقف حمزة على {شيئاً} بوجه النقل؟','{شَيا}',['{شيّا}','{شَيئا}','{شوا}'],'أما الإبدال مع الإدغام فيكون {شيّا}.');
+  TF(u,'٧','النقل أصل عند قالون في كل القرآن.',false,'لا نقل له إلا في {ءالآن} بيونس.');
+  TF(u,'٧','لا سكت لخلاد في الساكن المفصول وصلاً.',true,'عدم السكت قولاً واحداً.');
+  WHO(u,'٦','اكتبي من أصله نقل حركة الهمزة إلى الساكن قبلها',['warsh'],'ورش.');
+  WHO(u,'٧','اكتبي من وافق ورشاً في نقل {ءالآن} بيونس',['qalun'],'قالون.');
+  WHO(u,'٧','اكتبي من له السكت قولاً واحداً في «ال» التعريف وصلاً',['khalaf'],'خلف، ولخلاد السكت بخلاف.');
+
+  /* ---------- ١٤: تكملة فرش البقرة ---------- */
+  u='u14';
+  MC(u,'٨','كيف قرأ أبو عمرو {بارئكم} و{يأمركم}؟','بإسكان الهمزة والراء',['بضم الهمزة والراء','بحذف الهمزة والراء','بتشديد الهمزة والراء'],'«وإسكان بارئكم ويأمركم له»، والضمير يعود على أبي عمرو.');
+  MC(u,'٨','ما وجها الدوري في {بارئكم} و{يأمركم} ونحوهما؟','الإسكان والاختلاس',['الإسكان والإتمام','الاختلاس والإتمام','الإسكان والإشمام'],'أما السوسي فله الإسكان.');
+  MC(u,'٨','الاختلاس هو:','النطق بثلثي الحركة',['النطق بثلث الحركة','حذف الحركة كلها','النطق بحركة مركبة من حركتين'],'وقرأ الباقون بإتمام الحركة.',{lv:1});
+  MULTI(u,'٨','اختاري الكلمات التي أسكن أبو عمرو راءها',['{يأمركم}','{ينصركم}','{يشعركم}','{تأمرهم}'],['{يغفر لكم}','{يحذركم}','{يبشركم}'],'{يأمرهم، يأمركم، تأمرهم، ينصركم، يشعركم}، ومعها {بارئكم} بإسكان الهمزة.');
+  const gh=[['أبو عمرو وابن كثير والكوفيون','{نَغْفِر لكم}'],['نافع','{يُغْفَر لكم}'],['ابن عامر','{تُغْفَر لكم}']];
+  gh.forEach(([w,c],i)=>MC(u,'٨',`من قرأ ${c} في البقرة؟`,w,[...gh.filter((_,j)=>j!==i).map(x=>x[0]),'نافع وابن عامر معاً'],`${c}: ${w}.`,{id:'u14-gh-'+i}));
+  MC(u,'٨','من قرأ {النبيء} و{النبيئين} و{الأنبئاء} بالهمز؟','نافع',['ابن كثير','ابن عامر','حمزة'],'ويترتب عليه مد.',{lv:1});
+  MC(u,'٨','ما توجيه قراءة نافع {النبيء} بالهمز؟','من النبأ، لأنه ينبئ عن الله',['من النبوة، أي الارتفاع','من الإنباء، أي الإمهال','من النبت، أي الظهور'],'وقراءة الباقين بلا همز من «نبا» أي ارتفع.');
+  MC(u,'٨','من قرأ {الصابين} و{الصابون} بحذف الهمز؟','نافع',['أبو عمرو','الكسائي','ابن عامر'],'وقرأ الباقون بالهمز.',{lv:1});
+  const hz=[['حمزة','{هُزْؤاً} بإسكان الزاي مع الهمز'],['حفص','{هُزُواً} بضم الزاي وإبدال الهمزة واواً'],['باقي القراء','{هُزُؤاً} بضم الزاي مع الهمز']];
+  hz.forEach(([w,c],i)=>MC(u,'٨',i===2?'كيف قرأ القراء غير حمزة وحفص {هزؤاً}؟':`كيف قرأ ${w} {هزؤاً} وصلاً؟`,c,[...hz.filter((_,j)=>j!==i).map(x=>x[1]),'{هُزّاً} بتشديد الزاي بلا همز'],`${w}: ${c}. ومثلها {كفؤاً}.`,{id:'u14-hz-'+i}));
+  MC(u,'٨','ما وجها حمزة وقفاً على {هزؤاً}؟','النقل {هُزَا}، والإبدال {هُزْوا}',['التحقيق {هُزْؤا}، والسكت','التسهيل بين بين، والإدغام {هُزّا}','الإبدال {هُزُوا}، والتحقيق'],'ومثلها {كفؤاً}: {كُفَا} و{كُفْوا}.',{lv:3});
+  MC(u,'٨','من قرأ {عما يعملون} بالغيب في الموضع الأول (الآية ٧٤)؟','ابن كثير',['نافع وشعبة وابن كثير','نافع وابن كثير','أبو عمرو'],'«وبالغيب عما تعملون هنا دنا».');
+  MC(u,'٨','من قرأ {عما يعملون} بالغيب في الموضع الثاني (الآية ٨٥)؟','نافع وشعبة وابن كثير',['ابن كثير وحده','نافع وحفص وابن كثير','نافع وابن عامر وابن كثير'],'«إلى صفوه دلا»: ا نافع، ص شعبة، د ابن كثير.');
+  MC(u,'٨','من المرموز لهم في «إِلَى صَفْوِهِ دَلَا»؟','نافع وشعبة وابن كثير',['نافع وحفص وابن كثير','ورش وشعبة والدوري','ابن عامر وشعبة وابن كثير'],'ا: نافع، ص: شعبة، د: ابن كثير.',{verse:'وَغَيْبُكَ فِي الثَّانِي إِلَى صَفْوِهِ دَلَا'});
+  MC(u,'٩','من قرأ {خطيئاته} بالجمع؟','نافع',['ابن كثير','ابن عامر','أبو عمرو'],'«خطيئته التوحيد عن غير نافع».',{lv:1});
+  MC(u,'٩','من قرأ {لا يعبدون إلا الله} بياء الغيب؟','حمزة والكسائي وابن كثير',['نافع وابن عامر وعاصم','حمزة والكسائي فقط','ابن كثير وأبو عمرو'],'«شايع دخللا»: ش حمزة والكسائي، د ابن كثير.');
+  MC(u,'٩','من قرأ {وقولوا للناس حَسَناً} بفتحتين؟','حمزة والكسائي',['حمزة وحده','الكوفيون','ابن كثير وأبو عمرو'],'«وقل حسناً شكراً»: الشين لحمزة والكسائي.');
+  MC(u,'٩','كيف قرأ غير حمزة والكسائي {وقولوا للناس حسناً}؟','{حُسْناً} بضم الحاء وإسكان السين',['{حَسَناً} بفتح الحاء والسين','{حُسُناً} بضم الحاء والسين','{حَسْناً} بفتح الحاء وإسكان السين'],'أي قولاً ذا حسن.');
+  MC(u,'٩','من قرأ {تظاهرون} بتخفيف الظاء؟','الكوفيون',['أهل سما','حمزة والكسائي فقط','ابن عامر والكوفيون'],'«وتظاهرون الظاء خفف ثابتاً»: الثاء للكوفيين.');
+  MC(u,'٩','من قرأ {أسرى}؟','حمزة',['الكسائي','عاصم','نافع'],'وقرأ الباقون {أسارى}.',{lv:1});
+  MC(u,'٩','من قرأ {تُفادوهم} بضم التاء والألف؟','نافع والكسائي وعاصم',['حمزة والكسائي وعاصم','ابن كثير وأبو عمرو وابن عامر','نافع وابن عامر وعاصم'],'«إذ راق نفلا»: ا نافع، ر الكسائي، ن عاصم. والباقون {تَفدوهم}.');
+  MC(u,'٩','من أسكن الدال في {القدْس}؟','ابن كثير',['نافع','أبو عمرو','حمزة'],'وضمها الباقون.',{lv:1});
+  MC(u,'٩','من خفف {ينزل، تنزل، ننزل}؟','ابن كثير وأبو عمرو',['نافع وابن عامر','حمزة والكسائي','ابن كثير ونافع'],'«حق»: ابن كثير وأبو عمرو، من الإنزال.');
+  MC(u,'٩','قراءة {يُنَزِّل} بالتشديد من:','التنزيل',['الإنزال','النزول','المنازلة'],'والتخفيف من الإنزال.',{lv:1});
+  const jb=[['حمزة والكسائي','{جَبْرَئِيل}'],['شعبة','{جَبْرَئِل}'],['ابن كثير','{جَبْرِيل}'],['نافع وأبو عمرو وابن عامر وحفص','{جِبْرِيل}']];
+  jb.forEach(([w,c],i)=>{
+    MC(u,'٩',`من قرأ ${c}؟`,w,jb.filter((_,j)=>j!==i).map(x=>x[0]),`${c}: ${w}.`,{id:'u14-jb-'+i});
+    if(i<3)MC(u,'٩',`كيف قرأ ${w} لفظ {جبريل}؟`,c,jb.filter((_,j)=>j!==i).map(x=>x[1]),`${w}: ${c}.`,{id:'u14-jbr-'+i});
+  });
+  const mk=[['حفص وأبو عمرو','{ميكال}'],['نافع','{ميكائل}'],['ابن كثير وابن عامر وشعبة وحمزة والكسائي','{ميكائيل}']];
+  mk.forEach(([w,c],i)=>MC(u,'٩',`من قرأ ${c}؟`,w,[...mk.filter((_,j)=>j!==i).map(x=>x[0]),i===0?'شعبة وأبو عمرو':'حمزة والكسائي فقط'],`${c}: ${w}.`,{id:'u14-mk-'+i}));
+  const jm=[['نافع','{جِبْرِيل} و{ميكائل}'],['ابن كثير','{جَبْرِيل} و{ميكائيل}'],['أبو عمرو وحفص','{جِبْرِيل} و{ميكال}'],['ابن عامر','{جِبْرِيل} و{ميكائيل}'],['شعبة','{جَبْرَئِل} و{ميكائيل}'],['حمزة والكسائي','{جَبْرَئِيل} و{ميكائيل}']];
+  jm.forEach(([w,c],i)=>MC(u,'٩',`كيف قرأ ${w} لفظي (جبريل وميكال) معاً؟`,c,pick(jm.filter((_,j)=>j!==i).map(x=>x[1]),3),`${w}: ${c}.`,{id:'u14-jm-'+i,lv:3}));
+  MC(u,'١٠','من قرأ {ولكنِ الشياطينُ} بالتخفيف والرفع؟','ابن عامر وحمزة والكسائي',['نافع وابن كثير وأبو عمرو','ابن عامر ونافع وعاصم','الكوفيون وابن عامر'],'«كما شرطوا»: ك ابن عامر، ش حمزة والكسائي.');
+  MC(u,'١٠','كيف قرأ نافع وابن كثير وأبو عمرو وعاصم {ولكن الشياطين كفروا}؟','بتشديد النون ونصب {الشياطينَ}',['بتخفيف النون ورفع {الشياطينُ}','بتشديد النون ورفع {الشياطينُ}','بتخفيف النون ونصب {الشياطينَ}'],'«والعكس نحو سما العلا».');
+  MC(u,'١٠','لماذا كُسرت النون في {ولكنِ الشياطين} عند من خففها؟','منعاً لالتقاء الساكنين',['إتباعاً لكسرة الكاف','لأنها نون الوقاية','للدلالة على ياء محذوفة'],'ومعها رفع نون الشياطين.');
+  MC(u,'١٠','من قرأ {ما نُنْسِخ} بضم النون وكسر السين؟','ابن عامر',['نافع','ابن كثير','حمزة'],'«وننسخ به ضم وكسر كفى»: الكاف لابن عامر.',{lv:1});
+  MC(u,'١٠','من قرأ {نَنْسَأها} بالهمز؟','ابن كثير وأبو عمرو',['نافع وابن عامر','الكوفيون','ابن عامر وأبو عمرو'],'وقرأ ابن عامر والكوفيون ونافع {نُنْسِها}.');
+  const ns=[['ابن عامر','{ما نُنْسِخ … نُنْسِها}'],['ابن كثير وأبو عمرو','{ما نَنْسَخ … نَنْسَأها}'],['نافع والكوفيون','{ما نَنْسَخ … نُنْسِها}']];
+  ns.forEach(([w,c],i)=>MC(u,'١٠',`من قرأ ${c}؟`,w,[...ns.filter((_,j)=>j!==i).map(x=>x[0]),'حمزة والكسائي وابن عامر'],`${c}: ${w}.`,{id:'u14-ns-'+i,lv:3}));
+  MC(u,'١٠','من قرأ {عليم قالوا} بحذف الواو الأولى؟','ابن عامر',['نافع','ابن كثير','أبو عمرو'],'وقرأ الباقون {وقالوا}.',{lv:1});
+  MC(u,'١٠','كيف قرأ ابن عامر {كن فيكون}؟','بنصب {فيكونَ}',['برفع {فيكونُ}','بجزم {فيكنْ}','بإسكان {فيكونْ} وصلاً'],'وقرأ الباقون بالرفع.');
+  MC(u,'١٠','من قرأ {ولا تَسأل} بفتح التاء وجزم اللام؟','نافع',['ابن عامر','ابن كثير','حمزة'],'على أن «لا» ناهية.',{lv:1});
+  MC(u,'١٠','ما نوع «لا» في قراءة غير نافع {ولا تُسألُ}؟','نافية',['ناهية','زائدة','عاطفة'],'«وهو من بعد نفي لا»، وعند نافع ناهية.');
+  MC(u,'١٠','من قرأ {إبراهام} قولاً واحداً؟','هشام',['ابن ذكوان','شعبة','قالون'],'ولابن ذكوان الخلف في البقرة.');
+  MC(u,'١٠','ما مذهب ابن ذكوان في {إبراهيم} في البقرة؟','الوجهان: {إبراهام} و{إبراهيم}',['{إبراهام} قولاً واحداً','{إبراهيم} قولاً واحداً','الوجهان: {إبراهيم} و{إبرهم}'],'«ووجهان فيه لابن ذكوان هاهنا».');
+  MC(u,'١٠','من قرأ {واتخَذوا من مقام إبراهيم} بفتح الخاء؟','نافع وابن عامر',['ابن كثير وأبو عمرو','حمزة والكسائي','نافع وابن كثير'],'«عمّ»: نافع وابن عامر، على الإخبار.');
+  MC(u,'١٠','ما توجيه كسر الخاء في {واتخِذوا}؟','على الأمر',['على الإخبار','على النهي','على الاستفهام'],'والفتح على الإخبار.',{lv:1});
+  TF(u,'٨','قرأ السوسي {بارئكم} بالاختلاس وجهاً ثانياً.',false,'الاختلاس رُوي عن الدوري.');
+  TF(u,'٩','قرأ الكسائي {أسرى} كحمزة.',false,'{أسرى} لحمزة وحده، والباقون {أسارى}.');
+  WHO(u,'٨','اكتبي من له الإسكان والاختلاس في {بارئكم}',['duri_a'],'الدوري عن أبي عمرو.');
+  WHO(u,'٨','اكتبي من قرأ {تُغْفَر لكم} في البقرة',['ibnamir'],'ابن عامر.');
+  WHO(u,'٨','اكتبي من قرأ {هُزُواً} بإبدال الهمزة واواً',['hafs'],'حفص.');
+  WHO(u,'٨','اكتبي من قرأ {هُزْؤاً} بإسكان الزاي',['hamza'],'حمزة.');
+  WHO(u,'٨','اكتبي من قرأ {عما يعملون} بالغيب في الآية ٨٥',['nafi','shuba','ibnkathir'],'نافع وشعبة وابن كثير.');
+  WHO(u,'٩','اكتبي من قرأ {خطيئاته} بالجمع',['nafi'],'نافع.');
+  WHO(u,'٩','اكتبي من قرأ {لا يعبدون إلا الله} بياء الغيب',['hamza','kisai','ibnkathir'],'حمزة والكسائي وابن كثير.');
+  WHO(u,'٩','اكتبي من قرأ {تظاهرون} بالتخفيف',['asim','hamza','kisai'],'الكوفيون.');
+  WHO(u,'٩','اكتبي من قرأ {تُفادوهم} بضم التاء والألف',['nafi','kisai','asim'],'نافع والكسائي وعاصم.');
+  WHO(u,'٩','اكتبي من خفف {ينزل} و{تنزل} و{ننزل}',['ibnkathir','abuamr'],'ابن كثير وأبو عمرو.');
+  WHO(u,'٩','اكتبي من قرأ {جَبْرَئِل}',['shuba'],'شعبة.');
+  WHO(u,'٩','اكتبي من قرأ {ميكال}',['hafs','abuamr'],'حفص وأبو عمرو.');
+  WHO(u,'١٠','اكتبي من قرأ {ولكنِ الشياطينُ} بالتخفيف والرفع',['ibnamir','hamza','kisai'],'ابن عامر وحمزة والكسائي.');
+  WHO(u,'١٠','اكتبي من قرأ {نَنْسَأها} بالهمز',['ibnkathir','abuamr'],'ابن كثير وأبو عمرو.');
+  WHO(u,'١٠','اكتبي من قرأ {كن فيكونَ} بالنصب',['ibnamir'],'ابن عامر.');
+  WHO(u,'١٠','اكتبي من قرأ {واتخَذوا} بفتح الخاء',['nafi','ibnamir'],'نافع وابن عامر.');
+  WHO(u,'١٠','اكتبي من قرأ {إبراهام} قولاً واحداً في البقرة',['hisham'],'هشام.');
   return B;
 }
-function buildCards(){return []}
-if(typeof module!=='undefined')module.exports={buildBank,UNITS};
 
 </script>
 <script>
 /* ===== الحالة والتخزين ===== */
-const KEY='hirz-v2';
+const KEY='hirz-v3';
 let S={q:{},flags:[],last:null,nick:'',dev:'',theme:''};
-try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw));else{const o=JSON.parse(localStorage.getItem('hirz-v1')||'null');if(o){S.dev=o.dev||'';S.theme=o.theme||''}}}catch(e){}
+try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw));else{const o=JSON.parse(localStorage.getItem('hirz-v2')||localStorage.getItem('hirz-v1')||'{}');S.nick=o.nick||'';S.theme=o.theme||''}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 const BANK=buildBank();
 const BYID={};BANK.forEach(q=>BYID[q.id]=q);
@@ -610,14 +1145,9 @@ function mastery(unit){
   const sum=qs.reduce((a,q)=>a+Math.min(3,(S.q[q.id]||{}).box||0),0);
   return Math.round(100*sum/(3*qs.length));
 }
-function diff(q){
-  if(q.type==='shahid'||q.type==='text')return 3;
-  if(q.type==='multi')return 2;
-  if(q.options&&q.options[0]==='صح'||/^(u2-s2n|u2-n2s|u2-of|u3-s2m|u3-m2s|u1-nisba|u1-via)/.test(q.id))return 1;
-  return 2;
-}
+function diff(q){return q.lv||2}
 const LEVELS=[['mix','منوّع'],['1','سهل'],['2','متوسط'],['3','صعب']];
-const LEVEL_HINT={mix:'من كل المستويات',1:'اختيار من متعدد مباشر وصح أو خطأ',2:'أسئلة الأبواب والأحكام واختيار أكثر من إجابة',3:'كتابة الإجابة بنفسك، والشاهد والخريطة'};
+const LEVEL_HINT={mix:'من كل المستويات',1:'تعريفات ورموز وصح أو خطأ',2:'مذاهب القراء والتوجيه والأمثلة',3:'كتابة الإجابة بنفسك، وتفصيل الأوجه'};
 const mistakes=()=>BANK.filter(q=>{const r=S.q[q.id];return r&&r.w>0&&r.box<3});
 
 /* اختيار الأسئلة: الأضعف أولاً */
@@ -627,17 +1157,22 @@ function priority(q){
   if(r.w>0&&r.box===0)return Math.random()*.8;
   return 1.2+r.box+Math.random()*1.5;
 }
-function selectQs(pool,n){return pool.map(q=>[priority(q),q]).sort((a,b)=>a[0]-b[0]).slice(0,n).map(x=>x[1]).sort(()=>Math.random()-.5)}
+function selectQs(pool,n){
+  const g={};shuffle(pool).forEach(q=>(g[q.unit]=g[q.unit]||[]).push([priority(q),q]));
+  const ks=shuffle(Object.keys(g));ks.forEach(k=>g[k].sort((a,b)=>a[0]-b[0]));
+  const out=[];
+  while(out.length<n){let any=false;for(const k of ks){if(out.length>=n)break;const x=g[k].shift();if(x){out.push(x[1]);any=true}}if(!any)break}
+  return shuffle(out);
+}
 
 /* ===== التنقل ===== */
 let view=null, timerId=null;
 function go(fn,...args){
-  document.documentElement.dataset.dir=(fn===home||fn===lbView&&view&&view[0]===lbView)?'back':'fwd';
-  const run=()=>{closeUnits(true);clearInterval(timerId);view=[fn,args];fn(...args);window.scrollTo(0,0)};
+  const run=()=>{clearInterval(timerId);view=[fn,args];fn(...args);window.scrollTo(0,0)};
   const calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(document.startViewTransition&&!calm){try{document.startViewTransition(run)}catch(e){run()}}else run();
 }
-function hdr(back){return `<div class="top"><button class="brand" onclick="go(home)" aria-label="الرئيسية">شمّاعة</button><span class="hbtns">${back?`<button class="back" onclick="${back}">رجوع</button>`:''}${themeBtn()}</span></div>`}
+function hdr(back){return `<div class="top"><button class="brand" onclick="go(home)" aria-label="الرئيسية">حِرز</button><span class="hbtns">${back?`<button class="back" onclick="${back}">رجوع</button>`:''}${themeBtn()}</span></div>`}
 const ded='';
 
 function verseHtml(v,cls='bayt'){
@@ -645,10 +1180,9 @@ function verseHtml(v,cls='bayt'){
   return `<div class="${cls}"><span class="h">${v[0]}</span><span class="h">${v[1]}</span></div>`;
 }
 function heroVerse(){
-  const s=SHAHID[Math.floor(Math.random()*SHAHID.length)];
-  const line=s.lines[s.lines.length===1?0:Math.floor(Math.random()*s.lines.length)];
+  const l=HERO[Math.floor(Math.random()*HERO.length)];
   const fmt=t=>t.replace(/\{([^}]+)\}/g,(m,w)=>`<span class="r">${w}</span>`);
-  return `<div class="bayt"><span class="h">${fmt(line[0])}</span><span class="h">${fmt(line[1])}</span></div>`;
+  return `<div class="bayt"><span class="h">${fmt(l[0])}</span><span class="h">${fmt(l[1])}</span></div>`;
 }
 
 /* ===== الرئيسية ===== */
@@ -658,85 +1192,50 @@ function home(){
   app.innerHTML=`
   <div class="homebar">${themeBtn()}</div>
   <div class="hero">
-    <svg class="rack" viewBox="0 0 200 420" aria-hidden="true"><defs><linearGradient id="wd" x1="0" x2="1"><stop offset="0" stop-color="#d9a1b4"/><stop offset=".55" stop-color="#7a5a78"/><stop offset="1" stop-color="#4a3a5a"/></linearGradient><linearGradient id="cl" x1="0" x2="1"><stop offset="0" stop-color="#6a6e96"/><stop offset="1" stop-color="#3a3d58"/></linearGradient></defs><ellipse cx="100" cy="404" rx="62" ry="9" fill="#000" opacity=".28"/><path d="M100 330 L56 398 M100 330 L144 398 M100 330 L100 400" stroke="url(#wd)" stroke-width="9" stroke-linecap="round"/><path d="M92 40 Q88 58 94 74 Q86 92 92 110 Q84 130 93 150 L93 330 L107 330 L107 150 Q116 130 108 110 Q114 92 106 74 Q112 58 108 40 Z" fill="url(#wd)"/><ellipse cx="100" cy="30" rx="15" ry="20" fill="url(#wd)"/><path d="M100 150 Q58 150 40 118" stroke="url(#wd)" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="38" cy="114" r="9" fill="url(#wd)"/><path d="M100 170 Q142 170 160 138" stroke="url(#wd)" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="162" cy="134" r="9" fill="url(#wd)"/><path d="M100 232 Q64 232 46 208" stroke="url(#wd)" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="44" cy="204" r="8" fill="url(#wd)"/><path d="M100 250 Q138 250 156 226" stroke="url(#wd)" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="158" cy="222" r="8" fill="url(#wd)"/><path d="M82 14 Q100 2 118 14 Q132 70 126 150 L74 150 Q68 70 82 14 Z" fill="url(#cl)" opacity=".96"/><path d="M92 22 Q96 90 90 150 M108 22 Q104 90 110 150" stroke="#262941" stroke-width="1.4" fill="none" opacity=".7"/><path d="M150 134 L186 128 L190 190 L168 196 Z" fill="#3a3d58"/><path d="M150 134 L186 128 L184 150 L152 154 Z" fill="#4a4d6a"/></svg>
-    <h1>شمّاعة <span>الخلاف</span> <em>المشروخة</em></h1>
-    <p><span class="pill">٢٠ سؤالاً اختيارياً</span></p>
+    <h1>حِرز <span>الشاطبية</span></h1>
+    <p>${AR(BANK.length)} سؤالاً من ملخصي المقرر: الفتري وما بعده.</p>
     ${countdownHtml()}
-  </div>
-  <div class="rail"></div>
-  <div class="tiles">
-    <button class="tile t-main" onclick="go(runSession,{scope:'all',mode:'practice',n:20})"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg></span><span><b>تدريب عام</b><small>${seen?`الإتقان ${AR(total)}٪`:'٢٠ سؤالاً'}</small></span></button>
-    <button class="tile t-exam" onclick="go(runSession,{scope:'all',mode:'exam',n:20})"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4h6v3H9z"/><path d="M9 14l2 2 4-4"/></svg></span><span><b>اختبار</b><small>٢٠ سؤالاً</small></span></button>
-    <button class="tile wide t-mist" onclick="${m?`go(runSession,{scope:'mistakes',mode:'practice'})`:''}" ${m?'':'disabled'}><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></span><span><b>أخطائي</b><small>${m?`${AR(m)} سؤال للمراجعة`:'لا أخطاء، أحسنتِ'}</small></span></button>
   </div>
   <div class="lbcard">
     <div class="lbhead"><b>المتصدرات</b><button class="lnk" onclick="go(lbView)">عرض الكل ←</button></div>
     <div id="lbbody"><div class="empty" style="padding:14px">جارٍ التحميل…</div></div>
   </div>
+  ${heroVerse()}
+  <div class="tiles">
+    <button class="tile t-main" onclick="go(practiceSetup)">${ico('practice')}<span><b>تدريب</b><small>${seen?`الإتقان ${AR(total)}٪`:'تصحيح فوري مع الشرح'}</small></span></button>
+    <button class="tile t-exam" onclick="go(examSetup)">${ico('exam')}<span><b>اختبار</b><small>النتيجة في النهاية</small></span></button>
+  </div>
+  ${m?`<div class="row"><button class="ghost" onclick="go(runSession,{scope:'mistakes',mode:'practice',n:20})">مراجعة أخطائي (${AR(m)})</button></div>`:''}
   ${S.flags.length?`<div class="row"><button class="ghost" onclick="go(flagsView)">ملاحظاتي على الأسئلة (${AR(S.flags.length)})</button></div>`:''}
   ${ded}`;
   loadHomeLb();
 }
 
-/* ===== الوحدة ===== */
-function unitView(uid){
-  const idx=UNITS.findIndex(x=>x.id===uid), u=UNITS[idx], qs=BANK.filter(q=>q.unit===uid);
-  const hasSh=qs.some(q=>q.type==='shahid'), p=mastery(uid), col=UCOL[idx%3];
-  app.innerHTML=`${hdr('go(home)')}
-  <div class="uhero" style="--ua:var(${col})" data-n="${AR(idx+1)}">
-    <div class="uh-top"><span class="uh-n">${AR(idx+1)}</span>${ring(p,'style="--rt:rgba(255,255,255,.3);--rs:var(--card)"')}</div>
-    <h1>${u.title}</h1><p>${u.pages} · ${AR(qs.length)} سؤالاً</p>
-  </div>
-  <div class="tiles" style="--ua:var(${col})">
-    <button class="tile u solid" onclick="go(practiceSetup,'${uid}')">${ico('practice')}<span><b>تدريب</b><small>العدد والصعوبة بيدك</small></span></button>
-    <button class="tile u" onclick="go(learn,'${uid}')">${ico('learn')}<span><b>تعلّم</b><small>بطاقات للحفظ</small></span></button>
-    ${hasSh?`<button class="tile u" onclick="go(runSession,{scope:'${uid}',mode:'practice',only:'shahid'})">${ico('shahid')}<span><b>الشاهد والخريطة</b><small>من البيت للخريطة</small></span></button>`:''}
-    <button class="tile u ${hasSh?'':'wide'}" onclick="go(examSetup,'${uid}')">${ico('exam')}<span><b>اختبار</b><small>بدون تصحيح حتى النهاية</small></span></button>
-  </div>${ded}`;
-}
-
-/* ===== التعلّم ===== */
-function learn(uid){
-  const cards=shuffle(buildCards(uid));let i=0,flipped=false;
-  const isSym=c=>uid==='u2'||uid==='u3'?c.f.length<=5:false;
-  function draw(){
-    const c=cards[i];
-    app.innerHTML=`${hdr(`go(unitView,'${uid}')`)}
-    <div class="qmeta"><span>تعلّم · ${UNITS.find(u=>u.id===uid).title}</span><span>${AR(i+1)} / ${AR(cards.length)}</span></div>
-    <div class="flash"><div class="fc" id="fc" role="button" tabindex="0" aria-label="اقلبي البطاقة">
-      <div>${flipped?`<div class="bk ${c.verse?'v':''}">${esc(c.b)}</div><div class="lbl">${esc(c.f)}</div>`
-        :`<div class="front ${isSym(c)?'sym':''} ${c.verse?'v':''}">${esc(c.f)}</div><div class="lbl">اضغطي للقلب</div>`}</div>
-    </div></div>
-    <div class="row"><button class="ghost" id="prev">السابقة</button><button class="go" id="next">التالية</button></div>`;
-    $('#fc').onclick=$('#fc').onkeydown=e=>{if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;flipped=!flipped;draw()};
-    $('#next').onclick=()=>{i=(i+1)%cards.length;flipped=false;draw()};
-    $('#prev').onclick=()=>{i=(i-1+cards.length)%cards.length;flipped=false;draw()};
-  }
-  draw();
-}
-
 /* ===== الجلسات ===== */
+const inScope=(u,s)=>s==='all'||u===s||UNITS.some(x=>x.id===u&&x.part===s);
+const scopeName=s=>s==='all'?'كل المنهج':s==='mistakes'?'أخطائي':(PARTS.find(p=>p.id===s)||UNITS.find(u=>u.id===s)).title;
 function poolFor(opts){
-  let pool=opts.ids?opts.ids.map(id=>BYID[id]).filter(Boolean):opts.scope==='all'?BANK:opts.scope==='mistakes'?mistakes():BANK.filter(q=>q.unit===opts.scope);
+  let pool=opts.ids?opts.ids.map(id=>BYID[id]).filter(Boolean):opts.scope==='all'?BANK:opts.scope==='mistakes'?mistakes():BANK.filter(q=>inScope(q.unit,opts.scope));
   if(opts.only)pool=pool.filter(q=>q.type===opts.only);
   if(opts.level&&opts.level!=='mix')pool=pool.filter(q=>diff(q)===+opts.level);
   return pool;
 }
-function setupView(kind,scope){
-  const exam=kind==='exam';
-  let n=20,timed=false,level='mix';
-  const backCode=scope==='all'?'go(home)':`go(unitView,'${scope}')`;
-  const ui=scope==='all'?0:Math.max(0,UNITS.findIndex(u=>u.id===scope));
-  const col=exam?'--lav':(scope==='all'?'--rose':UCOL[ui%3]);
-  const name=scope==='all'?'كل المنهج':UNITS.find(u=>u.id===scope).title;
-  const dots={mix:3,'1':1,'2':2,'3':3};
+function setupView(kind){
+  const exam=kind==='exam', dots={mix:3,'1':1,'2':2,'3':3}, col=exam?'--lav':'--rose';
+  let n=20,timed=false,level='mix',part='all',unit='';
   function draw(){
+    const scope=unit||part;
     const avail=l=>poolFor({scope,level:l}).length;
+    if(!avail(level))level='mix';
     const total=avail(level), cnt=Math.min(n===0?total:n,total);
     const counts=exam?[10,20,40]:[10,20,40,0];
-    app.innerHTML=`${hdr(backCode)}
+    const us=part==='all'?[]:UNITS.filter(u=>u.part===part);
+    app.innerHTML=`${hdr('go(home)')}
     <div class="st" style="--ua:var(${col})">
-      <div class="st-hero"><span class="st-kick">${exam?'اختبار':'تدريب'} · ${name}</span><h1>${exam?'جاهزة للاختبار؟':'اختاري جلستك'}</h1></div>
+      <div class="st-hero"><span class="st-kick">${exam?'اختبار':'تدريب'} · ${scopeName(scope)}</span><h1>${exam?'جاهزة للاختبار؟':'اختاري جلستك'}</h1></div>
+      <h3 class="st-h">المحتوى</h3>
+      <div class="cnts c3 parts">${[['all','الكل','الملفان'],['p1','قبل الفتري','الملخص الأول'],['p2','بعد الفتري','الملخص الثاني']].map(([k,t,s])=>`<button class="ct ${k===part?'on':''}" data-p="${k}"><b>${t}</b><small>${s}</small></button>`).join('')}</div>
+      ${us.length?`<div class="uchips"><button class="uc ${unit?'':'on'}" data-u="">كل الأبواب</button>${us.map(u=>`<button class="uc ${u.id===unit?'on':''}" data-u="${u.id}">${u.title}</button>`).join('')}</div>`:''}
       <h3 class="st-h">مستوى الصعوبة</h3>
       <div class="lvls">${LEVELS.map(([k,t])=>`<button class="lv ${k===level?'on':''}" data-l="${k}" ${avail(k)?'':'disabled'}>
         <span class="tick">✓</span>
@@ -748,6 +1247,8 @@ function setupView(kind,scope){
       <p class="st-note">${exam?'لن يظهر التصحيح حتى تنتهي، ثم تراجعين كل سؤال.':'تصحيح فوري مع الشرح ورقم الصفحة، وتقدرين تعيدين أخطاء الجلسة.'}</p>
       <div class="st-cta"><button class="go big" id="start">${exam?'ابدئي الاختبار':'ابدئي التدريب'} · ${AR(cnt)} سؤالاً</button></div>
     </div>`;
+    app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{part=b.dataset.p;unit='';draw()});
+    app.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{unit=b.dataset.u;draw()});
     app.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{level=b.dataset.l;draw()});
     app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{n=+b.dataset.n;draw()});
     if(exam)$('#tm').onclick=()=>{timed=!timed;draw()};
@@ -755,8 +1256,8 @@ function setupView(kind,scope){
   }
   draw();
 }
-function practiceSetup(scope){setupView('practice',scope)}
-function examSetup(scope){setupView('exam',scope)}
+function practiceSetup(){setupView('practice')}
+function examSetup(){setupView('exam')}
 
 const X_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 const CHK='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -770,7 +1271,7 @@ function runSession(opts){
   const n=Math.min(opts.n||15,pool.length);
   let queue=selectQs(pool,n), idx=0, log=[], deadline=opts.timed?Date.now()+n*60000:null;
   const exam=opts.mode==='exam';
-  const back=opts.scope==='all'||opts.scope==='mistakes'?'go(home)':`go(unitView,'${opts.scope}')`;
+  const back='go(home)';
   const streakNow=()=>{let s=0;for(let i=log.length-1;i>=0;i--){if(log[i].ok===true)s++;else break}return s};
   if(deadline){timerId=setInterval(()=>{const el=$('#timer');const left=deadline-Date.now();if(left<=0){clearInterval(timerId);finish();return}if(el)el.textContent=mmss(left)},1000)}
 
@@ -793,7 +1294,7 @@ function runSession(opts){
     $('#sxx').onclick=()=>{
       if(exam&&!confirm('الخروج من الاختبار؟'))return;
       clearInterval(timerId);
-      if(opts.scope==='all'||opts.scope==='mistakes')go(home);else go(unitView,opts.scope);
+      go(home);
     };
     renderQ(q,$('#qc'),{exam,onDone:(ok,given)=>{
       log.push({q,ok,given});
@@ -836,7 +1337,6 @@ function showDock(html){
   });
 }
 function renderQ(q,el,{exam,onDone,onNext}){
-  if(q.type==='shahid')return renderShahid(q,el,{exam,onDone,onNext});
   const fb=(ok,extra,foot)=>exam?'':`<div class="dock ${ok?'ok':'no'}"><div class="dk-head"><span class="dk-ic">${ok?CHK:CRS}</span><b>${ok?PRAISE[_pi++%PRAISE.length]:OOPS[_pi++%OOPS.length]}</b>${ok?'<span class="dk-pts">+١</span>':''}</div>${extra?`<div class="dk-ans">${extra}</div>`:''}<p class="dk-ex">${esc(q.explain||'')}</p><span class="dk-ref">${esc(q.ref||'')}</span>${foot||''}<button class="go dk-next" id="nx">التالي</button></div>`;
   const sym=q.big&&q.prompt.includes('«')?q.prompt.match(/«([^»]+)»/)[1]:'';
   const head=`${sym?`<div class="symbig" data-l="${sym.length}">${esc(sym)}</div>`:''}<p class="prompt ${q.prompt.length>70?'long':''}">${esc(q.prompt)}</p>${q.verse?`<div class="qverse">${esc(q.verse)}</div>`:''}`;
@@ -886,74 +1386,6 @@ function checkText(q,v){
   return setMatches(v,q.ids);
 }
 
-/* ===== الشاهد ===== */
-function renderShahid(q,el,{exam,onDone,onNext}){
-  // تقطيع البيت إلى كلمات قابلة للنقر. الشطر غير المطلوب يظهر باهتاً وغير قابل للّمس
-  let k=0;const targets=new Set();
-  const isAct=(li,hi)=>!q.ask||q.ask.some(([a,b])=>a===li&&b===hi);
-  const lineHtml=(line,li)=>line.map((half,hi)=>{
-    if(!isAct(li,hi))return `<span class="half off" aria-hidden="true">${half.replace(/[{}]/g,'')}</span>`;
-    return `<span class="half">${
-      half.split(/(\{[^}]+\}|\s+)/).filter(s=>s&&!/^\s+$/.test(s)).map(w=>{
-        const t=w.startsWith('{');const txt=t?w.slice(1,-1):w;const id=k++;if(t)targets.add(id);
-        return `<button class="tok" data-k="${id}">${txt}</button>`}).join(' ')}</span>`}).join('');
-  const verses=q.lines.map((l,li)=>`<div class="sh-verse">${lineHtml(l,li)}</div>`).join('');
-  const askLbl=q.ask?(q.askLabel||(q.lines.length===1?(q.ask[0][1]===0?'المطلوب: الشطر الأول من البيت فقط':'المطلوب: الشطر الثاني من البيت فقط'):'المطلوب: الأجزاء الواضحة فقط')):'';
-  const askNote=askLbl?`<div class="ask-note">${esc(askLbl)}</div>`:'';
-  const readerChips=READERS.map(r=>[r.id,...r.rawis]).flat();
-  el.innerHTML=`<p class="prompt">استخرجي الخريطة من البيت</p>${askNote}${verses}
-  <p class="hint">${q.ask?'المسي الكلمات التي فيها رمز أو اسم القارئ في الشطر المطلوب فقط':'المسي الكلمات التي فيها رمز أو اسم القارئ'}</p>
-  <div class="field"><label for="w">اللفظ القرآني المختلف فيه</label><input type="text" id="w" autocomplete="off"></div>
-  <div class="field"><label>المرموز لهم أو المصرّح بأسمائهم (لا تختاري الباقين)</label>
-    <div class="chips">${readerChips.map(id=>`<button class="chip ${ALL[id].rawis?'reader':''}" data-id="${id}">${label(id)}</button>`).join('')}</div></div>
-  <div class="field"><label for="sh">الشاهد</label><textarea id="sh" placeholder="اكتبي موضع الشاهد من البيت"></textarea></div>
-  <div class="field"><label for="ra">وجه قراءة المرموز لهم</label><textarea id="ra"></textarea></div>
-  <div class="field"><label for="rb">قراءة الباقين</label><textarea id="rb"></textarea></div>
-  <div class="row"><button class="go" id="chk">تحقّقي</button></div><div id="res"></div>`;
-  const tsel=new Set(), csel=new Set();
-  el.querySelectorAll('.tok').forEach(b=>b.onclick=()=>{const id=+b.dataset.k;tsel.has(id)?tsel.delete(id):tsel.add(id);b.classList.toggle('on')});
-  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const id=b.dataset.id;csel.has(id)?csel.delete(id):csel.add(id);b.classList.toggle('on')});
-  $('#chk').onclick=()=>{
-    const who=q.groups.flatMap(g=>g.who);
-    const wv=$('#w').value, shv=$('#sh').value;
-    const part={
-      word: q.accept.some(a=>{const A=norm(a),V=norm(wv);return V&&(A===V||V.includes(A)||A.includes(V)&&V.length>=4)}),
-      toks: sameSet(tsel,targets),
-      who: sameSet(csel,who),
-      shahid: (()=>{const A=norm(q.shahid),V=norm(shv);if(!V)return false;if(A===V)return true;const aw=A.split(' '),vw=new Set(V.split(' '));return aw.filter(w=>vw.has(w)).length/aw.length>=.85})(),
-      read:null
-    };
-    // إظهار التصحيح على البيت والأزرار
-    el.querySelectorAll('.tok').forEach(b=>{b.disabled=true;const id=+b.dataset.k;b.classList.remove('on');if(targets.has(id))b.classList.add(tsel.has(id)?'right':'miss');else if(tsel.has(id))b.classList.add('extra')});
-    el.querySelectorAll('.chip').forEach(b=>{b.disabled=true;const id=b.dataset.id;if(who.includes(id))b.classList.add(csel.has(id)?'on':'ok');else if(csel.has(id)){b.classList.remove('on');b.classList.add('no')}});
-    ['w','sh','ra','rb'].forEach(i=>$('#'+i).disabled=true);
-    $('#w').classList.add(part.word?'ok':'no');$('#sh').classList.add(part.shahid?'ok':'no');
-    $('#chk').remove();
-    const tick=v=>v?'<span class="mark">✓</span>':'<span class="mark" style="color:var(--wrong)">✗</span>';
-    $('#res').innerHTML=`
-    <div class="map"><h3>الخريطة الصحيحة</h3>
-      <div class="root">${esc(q.word)} ${tick(part.word)}</div>
-      <div class="branches">
-        ${q.groups.map(g=>`<div class="br"><b>${esc(g.reading)}</b>${names(g.who)}<br><small>${esc(g.codes)}</small></div>`).join('')}
-        <div class="br sh"><b>الشاهد ${tick(part.shahid)}</b>${esc(q.shahid)}</div>
-        <div class="br rest"><b>الباقون</b>${esc(q.rest)}</div>
-      </div>
-      <p class="hint" style="margin-top:10px">مواضع الرموز ${tick(part.toks)} · القراء ${tick(part.who)}<br><span style="font-size:12px">${esc(q.ref)}</span></p>
-      <p class="hint" style="margin:6px 0">قارني كتابتك لوجه القراءة وقراءة الباقين بالخريطة:</p>
-      <div class="self"><button data-s="1">كتبتها صح</button><button data-s="0">فيها نقص</button></div>
-      ${part.word&&part.shahid?'':'<button class="flag" id="ovr">كتبتُ اللفظ أو الشاهد بصيغة صحيحة أخرى</button>'}
-    </div>`;
-    if($('#ovr'))$('#ovr').onclick=()=>{part.word=true;part.shahid=true;$('#ovr').remove();$('#w').className='ok';$('#sh').className='ok'};
-    el.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{
-      part.read=b.dataset.s==='1';
-      const ok=part.word&&part.toks&&part.who&&part.shahid&&part.read;
-      el.querySelector('.self').innerHTML=`<div class="fb ${ok?'ok':'no'}" style="margin:0;flex:1"><b>${ok?'الخريطة كاملة · +١ نقطة 🌷':'راجعي ما عليه ✗ ثم أعيديها لاحقاً'}</b></div>`;
-      onDone(ok,'خريطة');
-      if(!exam){el.insertAdjacentHTML('beforeend','<div class="row"><button class="go" id="nx">التالي</button></div>');$('#nx').onclick=onNext}
-    });
-  };
-}
-
 /* ===== النتائج ===== */
 function results(log,exam,opts,back){
   submitScore();
@@ -974,8 +1406,8 @@ function results(log,exam,opts,back){
     ${w.length?`<div class="row"><button class="go" onclick="go(runSession,${esc(JSON.stringify({scope:opts.scope,mode:'practice',ids:w,n:w.length}))})">أعيدي أخطاء هذه الجلسة (${AR(w.length)})</button></div>`:''}
     <div class="row"><button class="${w.length?'ghost':'go'}" onclick="go(runSession,${esc(JSON.stringify({...opts,ids:undefined}))})">جلسة جديدة بنفس الإعدادات</button><button class="ghost" onclick="go(home)">الرئيسية</button></div>
   </div>
-  ${exam?`<h2>مراجعة الإجابات</h2>${log.map(l=>`<div class="rev ${l.ok?'':'no'}"><div>${l.ok?'✓':'✗'} ${esc(l.q.type==='shahid'?'خريطة: '+l.q.word:l.q.prompt)}${l.q.verse?' — '+esc(l.q.verse):''}</div>
-     ${l.q.type==='shahid'?'':`<div class="a">إجابتك: ${esc(l.given||'—')}</div><div>الصحيح: <b>${esc(Array.isArray(l.q.correct)?l.q.correct.join('، '):l.q.correct||l.q.model)}</b></div>`}
+  ${exam?`<h2>مراجعة الإجابات</h2>${log.map(l=>`<div class="rev ${l.ok?'':'no'}"><div>${l.ok?'✓':'✗'} ${esc(l.q.prompt)}${l.q.verse?' — '+esc(l.q.verse):''}</div>
+     <div class="a">إجابتك: ${esc(l.given||'—')}</div><div>الصحيح: <b>${esc(Array.isArray(l.q.correct)?l.q.correct.join('، '):l.q.correct||l.q.model)}</b></div>
      ${l.q.explain?`<div class="a">${esc(l.q.explain)} · ${esc(l.q.ref||'')}</div>`:''}</div>`).join('')}`:''}
   ${ded}`;
   const rb=app.querySelector('.ring.xl b');if(rb){rb.textContent='٠٪';countUp(rb,pct,1100,'٪')}
@@ -990,7 +1422,7 @@ function flagQ(id){
   alert('حُفظت الملاحظة، تجدينها في الرئيسية.');
 }
 function flagsView(){
-  const txt=S.flags.map(f=>{const q=BYID[f.id];return `[${f.id}] ${q?(q.type==='shahid'?q.word:q.prompt):''}${f.note?' — '+f.note:''}`}).join('\n');
+  const txt=S.flags.map(f=>{const q=BYID[f.id];return `[${f.id}] ${q?q.prompt:''}${f.note?' — '+f.note:''}`}).join('\n');
   app.innerHTML=`${hdr('go(home)')}<div class="unit-head"><h1>ملاحظاتي على الأسئلة</h1><p>انسخي القائمة وأرسليها لمن يصحّح الأسئلة.</p></div>
   ${S.flags.map(f=>{const q=BYID[f.id];return `<div class="rev"><div>${esc(q?(q.type==='shahid'?'خريطة: '+q.word:q.prompt):f.id)}</div>${f.note?`<div class="a">${esc(f.note)}</div>`:''}<button class="flag" data-del="${f.id}">حذف</button></div>`}).join('')}
   <div class="row"><button class="go" id="cp">نسخ القائمة</button></div>`;
@@ -999,20 +1431,9 @@ function flagsView(){
 }
 
 /* ===== المرجع ===== */
-function reference(){
-  app.innerHTML=`${hdr('go(home)')}<div class="unit-head"><h1>المرجع السريع</h1></div>
-  <h2>الرموز الفردية</h2><div class="tbl"><table><tr><th>الكلمة</th><th>القارئ</th><th>الراوي الأول</th><th>الراوي الثاني</th></tr>
-  ${READERS.map(r=>`<tr><td class="s">${r.word}</td><td>${r.sym} ${r.name}</td>${r.rawis.map(x=>`<td>${ALL[x].sym} ${label(x)}</td>`).join('')}</tr>`).join('')}</table></div>
-  <h2>الرموز الجماعية</h2><div class="tbl"><table><tr><th>الرمز</th><th>النوع</th><th>من يشمل</th></tr>
-  ${GROUPS.map(g=>`<tr><td class="s">${g.sym}</td><td>${g.kind}</td><td>${g.desc}</td></tr>`).join('')}</table></div>
-  <h2>القراء</h2><div class="tbl"><table><tr><th>القارئ</th><th>النسبة</th><th>الرواية عنه</th></tr>
-  ${READERS.map(r=>`<tr><td>${r.name}</td><td>${r.nisba}</td><td>${r.via}</td></tr>`).join('')}</table></div>
-  <h2>الأضداد</h2><div class="tbl"><table><tr><th>الحكم</th><th>ضده</th></tr>
-  ${[['المد','القصر'],['الإثبات','الحذف'],['الفتح','الإمالة'],['الإدغام','الإظهار'],['الهمز','ترك الهمز'],['النقل','إبقاء الحركة'],['الاختلاس','إتمام الحركة'],['الجزم','الرفع'],['التذكير','التأنيث'],['الغيب','الخطاب'],['التخفيف','التشديد'],['الجمع','الإفراد'],['التنوين','ترك التنوين'],['التحريك المطلق (الفتح)','الإسكان'],['النون','الياء'],['الفتح','الكسر'],['النصب','الخفض'],['الرفع','النصب'],['الضم (غير مقيد)','الفتح']].map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table></div>
-  ${ded}`;
-}
 
 /* ===== لوحة المتصدرات (Supabase) ===== */
+const SEASON='2026-12-18T19:19:00Z'; // تظهر في اللوحة مشاركات هذا المحتوى فقط
 const SB_URL='https://mctfkeylqbxyonekxhcy.supabase.co';
 const SB_KEY='sb_publishable_PHq7yl5v7HgKK0aQSREigg_HSwkBQzv';
 function uuid(){return (window.crypto&&crypto.randomUUID)?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})}
@@ -1044,7 +1465,7 @@ async function lbView(sortKey){
   await submitScore();
   let rows;
   try{
-    const r=await fetch(SB_URL+'/rest/v1/leaderboard?select=name,correct,answered,mastery,updated_at&updated_at=gte.2026-10-16T10:50:00Z&order=correct.desc&limit=200',{headers:{'apikey':SB_KEY}});
+    const r=await fetch(SB_URL+'/rest/v1/leaderboard?select=name,correct,answered,mastery,updated_at&updated_at=gte.'+SEASON+'&order=correct.desc&limit=200',{headers:{'apikey':SB_KEY}});
     if(!r.ok)throw new Error(r.status);
     rows=await r.json();
   }catch(e){
@@ -1116,8 +1537,9 @@ async function adminDelete(name){
 }
 
 /* ===== الوضع الليلي وعدّاد الاختبار ===== */
-const EXAM=[2026,9,11]; // 11 أكتوبر 2026 (الشهر يبدأ من 0)
+const EXAM=null; // لتفعيل العدّاد: [السنة، الشهر (يبدأ من 0)، اليوم]
 function countdownHtml(){
+  if(!EXAM)return '';
   const t=new Date(), a=new Date(t.getFullYear(),t.getMonth(),t.getDate()), b=new Date(EXAM[0],EXAM[1],EXAM[2]);
   const d=Math.round((b-a)/86400000);
   if(d<0)return '';
@@ -1128,7 +1550,7 @@ function isDark(){return S.theme?S.theme==='dark':!!(window.matchMedia&&matchMed
 function applyTheme(){
   const r=document.documentElement;
   if(S.theme)r.setAttribute('data-theme',S.theme);else r.removeAttribute('data-theme');
-  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=isDark()?'#1C2036':'#F3E6EE';
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=isDark()?'#1F1820':'#FBF6F7';
 }
 function themeBtn(){return `<button class="theme" onclick="toggleTheme()" aria-label="تبديل الوضع الليلي">${isDark()?'☀️':'🌙'}</button>`}
 function toggleTheme(){
@@ -1140,7 +1562,7 @@ applyTheme();
 /* ===== المتصدرات في الصفحة الرئيسية ===== */
 let LBC={t:0,rows:null};
 async function fetchRows(){
-  const r=await fetch(SB_URL+'/rest/v1/leaderboard?select=name,correct,answered,mastery,updated_at&updated_at=gte.2026-10-16T10:50:00Z&order=correct.desc&limit=200',{headers:{'apikey':SB_KEY}});
+  const r=await fetch(SB_URL+'/rest/v1/leaderboard?select=name,correct,answered,mastery,updated_at&updated_at=gte.'+SEASON+'&order=correct.desc&limit=200',{headers:{'apikey':SB_KEY}});
   if(!r.ok)throw new Error(r.status);
   return r.json();
 }
@@ -1187,40 +1609,12 @@ function countUp(el,to,dur,suffix){
 function petals(){
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const box=document.createElement('div');box.className='petals';
-  const em=['✦','❖','✧','•'];
+  const em=['🌸','🌷','✨','💮'];
   for(let i=0;i<22;i++){const s=document.createElement('span');s.textContent=em[i%em.length];
     s.style.cssText=`left:${(Math.random()*100).toFixed(1)}%;animation-delay:${(Math.random()*1.2).toFixed(2)}s;animation-duration:${(2.6+Math.random()*1.8).toFixed(2)}s;font-size:${(16+Math.random()*14).toFixed(0)}px`;
     box.appendChild(s)}
   document.body.appendChild(box);setTimeout(()=>box.remove(),5400);
 }
-
-/* ===== قائمة الوحدات المنبثقة ===== */
-function openUnits(){
-  if(document.getElementById('sheet'))return;
-  const el=document.createElement('div');el.id='sheet';el.className='backdrop';
-  el.innerHTML=`<div class="sheet" role="dialog" aria-modal="true" aria-label="الوحدات">
-    <div class="sh-grab"></div>
-    <div class="sh-head"><div><b>الوحدات</b><small>${AR(UNITS.length)} وحدة · إتقانك العام ${AR(mastery())}٪</small></div><button class="back" id="shx">إغلاق</button></div>
-    <div class="ugrid">${UNITS.map((u,i)=>{const p=mastery(u.id),n=BANK.filter(q=>q.unit===u.id).length;return `
-      <button class="ucard" style="--ua:var(${UCOL[i%3]});animation-delay:${(.08+i*.04).toFixed(2)}s" onclick="go(unitView,'${u.id}')">
-        <span class="uc-top"><span class="un">${AR(i+1)}</span>${ring(p)}</span>
-        <span class="ut">${u.title}</span>
-        <span class="up">${u.pages} · ${AR(n)} سؤالاً</span>
-      </button>`}).join('')}</div></div>`;
-  document.body.appendChild(el);
-  document.body.style.overflow='hidden';
-  el.onclick=e=>{if(e.target===el)closeUnits()};
-  $('#shx').onclick=()=>closeUnits();$('#shx').focus();
-}
-function closeUnits(immediate){
-  const el=document.getElementById('sheet');
-  if(!el)return;
-  document.body.style.overflow='';
-  if(immediate===true||el.classList.contains('out')){el.remove();return}
-  el.classList.add('out');
-  setTimeout(()=>{if(el.parentNode)el.remove()},230);
-}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeUnits()});
 
 view=[home,[]];home();
 </script>
