@@ -466,6 +466,7 @@ td.s{font-family:var(--verse);font-size:21px;color:var(--ramz);width:56px;text-a
 .uc{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 15px;min-height:42px;font-family:inherit;font-size:14.5px;line-height:1.4;cursor:pointer;touch-action:manipulation;transition:transform .22s cubic-bezier(.34,1.56,.64,1),background .2s,border-color .2s}
 .uc.on{background:var(--ua);border-color:var(--ua);color:var(--card);font-weight:600}
 .uc:active{transform:scale(.95)}
+.lbcard[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -1196,7 +1197,7 @@ function home(){
     <p>${AR(BANK.length)} سؤالاً من ملخصي المقرر: الفتري وما بعده.</p>
     ${countdownHtml()}
   </div>
-  <div class="lbcard">
+  <div class="lbcard" id="lbcard" ${LBC.rows?'':'hidden'}>
     <div class="lbhead"><b>المتصدرات</b><button class="lnk" onclick="go(lbView)">عرض الكل ←</button></div>
     <div id="lbbody"><div class="empty" style="padding:14px">جارٍ التحميل…</div></div>
   </div>
@@ -1580,11 +1581,11 @@ function miniLbHtml(rows){
 async function loadHomeLb(){
   const box=()=>document.getElementById('lbbody');
   if(!box())return;
-  const show=rows=>{const b=box();if(b)b.innerHTML=miniLbHtml(rows)};
+  const show=rows=>{const b=box();if(b){b.innerHTML=miniLbHtml(rows);$('#lbcard').hidden=false}};
   if(LBC.rows&&Date.now()-LBC.t<20000){show(LBC.rows);return}
   if(LBC.rows)show(LBC.rows);
   try{const rows=await fetchRows();LBC={t:Date.now(),rows};show(rows)}
-  catch(e){const b=box();if(b&&!LBC.rows)b.innerHTML='<div class="empty" style="padding:14px">تعذّر تحميل المتصدرات.</div>'}
+  catch(e){/* اللوحة متوقفة: تبقى البطاقة مخفية */}
 }
 
 
